@@ -134,4 +134,4 @@ The demo's unit tests run as their own Vitest project with the same swaps, and f
 
 ## Budget
 
-**44.1 KB gzipped** at 1.0.0 (level 9, as `pnpm size` measures; Vite's build output says about 45.7 KB), against a budget of **47 KB**. The palette page's budget is 44 KB, but its CSS and strings are separate files; here they're inside, about 5.5 KB between them. `pnpm size` checks it whenever `.output/demo` exists, and CI builds it on every PR.
+**44.1 KB gzipped** at 1.0.0 (level 9, as `pnpm size` measures; Vite's build output says about 45.7 KB), against a budget of **48 KB**. The palette page's budget is 45 KB, but its CSS and strings are separate files; here they're inside, about 5.5 KB between them. `pnpm size` checks it whenever `.output/demo` exists, and CI builds it on every PR.
