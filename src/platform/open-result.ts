@@ -10,6 +10,8 @@ export interface HostTab {
   windowId: number
   /** In a private window. */
   incognito?: boolean
+  /** The tab Aloft's own tab was opened beside, to go back to. */
+  openerTabId?: number | undefined
 }
 
 export interface OpenContext {
