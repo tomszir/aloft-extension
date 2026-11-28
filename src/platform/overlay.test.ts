@@ -117,7 +117,12 @@ describe('openAloft', () => {
     vi.spyOn(fakeBrowser.scripting, 'executeScript').mockRejectedValue(new Error('denied'))
     const create = vi.spyOn(fakeBrowser.tabs, 'create')
     await openAloft(browserPage(false))
-    expect(create).toHaveBeenCalledWith({ url: paletteTabUrl(), windowId: 3, index: 1 })
+    expect(create).toHaveBeenCalledWith({
+      url: paletteTabUrl(),
+      windowId: 3,
+      index: 1,
+      openerTabId: 7,
+    })
   })
 
   it('in a private window, opens its tab there only where the browser keeps it there', async () => {
