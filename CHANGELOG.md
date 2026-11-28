@@ -4,6 +4,16 @@
      added on the release PR (scripts/release-notes.ts); rewrite it in plain
      words before merging. See docs/releasing.md. -->
 
+## 1.1.0 — 28 November 2026
+
+- Keep private windows' tabs and picks out of normal windows.
+- Return to the page you were on when closing Aloft's own tab.
+- Show site icons in firefox for tabs whose icon needs no download.
+- Back up and restore your settings, themes and keywords.
+- Close, reload, mute, bookmark and move the tab you're on.
+- Act on a result from its menu with Ctrl+K or a right click.
+- Search only open tabs, bookmarks or history with @tabs.
+
 ## 1.0.1 — 27 November 2026
 
 - Small fixes and improvements.
