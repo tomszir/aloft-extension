@@ -128,6 +128,15 @@ export const test = base.extend<
     // A fresh profile opens the onboarding tab once the install finishes. If
     // that lands mid-test it becomes the active tab a test is waiting on.
     await expect.poll(() => tabUrls(control)).toContain(`${EXTENSION_ORIGIN}/onboarding.html`)
+    // On a busy machine the onboarding tab opens after this page and hides it.
+    // A hidden tab gets no animation frames, and Puppeteer's clicks wait for
+    // them, so a click on this page would hang until the test timed out.
+    // Puppeteer's bringToFront refuses extension pages, so the tabs API does it.
+    await control.evaluate(async () => {
+      const api = Reflect.get(globalThis, 'browser') as Api
+      const own = await api.tabs.getCurrent()
+      if (own?.id !== undefined) await api.tabs.update(own.id, { active: true })
+    })
     await use(control)
   },
 })
@@ -165,6 +174,7 @@ type Api = {
     query: (query: object) => Promise<Tab[]>
     update: (id: number, props: object) => Promise<unknown>
     create: (props: object) => Promise<Tab>
+    getCurrent: () => Promise<Tab | undefined>
   }
   runtime: { getBackgroundPage: () => Promise<object> }
 }
