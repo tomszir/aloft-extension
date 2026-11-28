@@ -16,6 +16,7 @@ const tab = (id: number, windowId: number, url: string, extra: Partial<Browser.t
     title: `Tab ${id}`,
     pinned: false,
     active: false,
+    incognito: false,
     status: 'complete',
     lastAccessed: id,
     ...extra,
