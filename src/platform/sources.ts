@@ -15,6 +15,15 @@ const UNOPENABLE = import.meta.env.FIREFOX
   : /^javascript:/i
 const isOpenable = (url: string) => isWorthListing(url) && !UNOPENABLE.test(url)
 
+// Firefox has no favicon cache (docs/browsers.md), but a tab whose icon is a
+// data: image already holds it, so showing it fetches nothing. Large ones are
+// left out, since the overlay's tabs cross the relay on every tab event.
+const MAX_ICON_LENGTH = 16_384
+const dataIcon = (favIconUrl: string | undefined) =>
+  favIconUrl && favIconUrl.length <= MAX_ICON_LENGTH && /^data:image\//i.test(favIconUrl)
+    ? favIconUrl
+    : undefined
+
 /**
  * Open tabs in normal windows, or only in private ones when `incognito`. Each
  * kind of window keeps to its own tabs, as the browser's own tab search does:
@@ -25,6 +34,7 @@ export async function loadTabs(incognito = false): Promise<TabEntry[]> {
   return tabs.flatMap((t) => {
     const url = t.url || t.pendingUrl
     if (t.id === undefined || !url || t.incognito !== incognito || !isWorthListing(url)) return []
+    const icon = import.meta.env.FIREFOX ? dataIcon(t.favIconUrl) : undefined
     return [
       {
         tabId: t.id,
@@ -37,6 +47,7 @@ export async function loadTabs(incognito = false): Promise<TabEntry[]> {
         title: t.title || url,
         url,
         lastAccessed: t.lastAccessed ?? 0,
+        ...(icon && { icon }),
       },
     ]
   })
