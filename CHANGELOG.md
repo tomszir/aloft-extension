@@ -4,6 +4,27 @@
      added on the release PR (scripts/release-notes.ts); rewrite it in plain
      words before merging. See docs/releasing.md. -->
 
+## 1.1.0 — 28 November 2026
+
+Aloft 1.1 does more with your tabs without leaving the keyboard, and can back up everything you've set up.
+
+### Tabs and results
+
+- Type > to close, reload, mute or bookmark the tab you're on, move it to another window, or close its duplicates. Each one shows only when it applies.
+- Press Ctrl+K (⌘K on a Mac), or right-click a result, to act on it: switch to it, close, move, pin or mute a tab, copy an address, or remove a page from your history. A page you remove is also no longer put first for what you typed.
+- Type @tabs, @bookmarks or @history and Space to search just one of them. Type @ to see them listed with your keywords.
+
+### Settings
+
+- Back up your settings, themes and keywords to a file, and restore them on another computer. Aloft shows what will change before anything is replaced.
+
+### Fixes
+
+- In a private window, Aloft lists only that window's tabs, and doesn't remember what you pick there. Private tabs no longer show up in your other windows.
+- In Chromium browsers, Aloft's shortcut does nothing on a private window's own pages, like the new tab page, instead of opening Aloft in one of your other windows.
+- Pressing Esc in Aloft's own tab, which opens beside pages it can't appear over, takes you back to the page you were on.
+- In Firefox, sites whose tab already has its icon built in now show it instead of a letter.
+
 ## 1.0.1 — 27 November 2026
 
 - Small fixes and improvements.
