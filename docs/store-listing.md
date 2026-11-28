@@ -15,16 +15,16 @@ The text and answers for the Web Store developer dashboard, kept here so they ch
 > Press Alt+Q and a search bar floats over the page you're on. Type to find what you need, press Enter, and you're there. Esc puts you back exactly where you were.
 >
 > ONE SEARCH FOR EVERYTHING
-> Open tabs in every window, history, bookmarks and recently closed tabs, ranked together, with what matched marked in each result. Type an address to go straight to it, or anything else to search the web with your default search engine.
+> Open tabs in every window, history, bookmarks and recently closed tabs, ranked together, with what matched marked in each result. Type an address to go straight to it, or anything else to search the web with your default search engine. Type @tabs, @bookmarks or @history to search just one of them.
 >
 > PINNED TABS, ONE KEY AWAY
 > Your pinned tabs sit at the top of the bar. Alt+1 to Alt+9 opens them.
 >
 > ACTIONS
-> Type > to pin or duplicate the tab, move it to a new window, close other tabs or reopen a closed one. Or jump to your browser's history, downloads, bookmarks, passwords, extensions or settings, all without the mouse.
+> Type > to close, reload, mute, pin, bookmark or duplicate the tab you're on, move it to another window, close duplicate or other tabs, or reopen a closed one. Or jump to your browser's history, downloads, bookmarks, passwords, extensions or settings, all without the mouse. Ctrl+K on any result opens a menu to close, move, pin or mute a tab, copy an address or remove a page from your history.
 >
 > LOOKS LIKE YOUR BROWSER, OR LIKE YOU WANT
-> Light and dark follow your system, with built-in themes, or make your own: colors, corners, font and density, shared as a file if you like. The settings page shows a live preview of every change.
+> Light and dark follow your system, with built-in themes, or make your own: colors, corners, font and density, shared as a file if you like. The settings page shows a live preview of every change. Back up all your settings, themes and keywords to a file, and restore them anywhere.
 >
 > PRIVATE BY DESIGN
 > Aloft makes no network requests and collects nothing. Your tabs, history and bookmarks are only read on your device, while the bar is open, and the bar runs in a frame that web pages can't read.

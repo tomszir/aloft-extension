@@ -25,9 +25,10 @@ Press <kbd>Alt</kbd>+<kbd>Q</kbd>, or <kbd>Ctrl</kbd>+<kbd>T</kbd> if you give i
 - **Keywords:** type `yt`, `gh`, `cl` or `gpt` and Space to search YouTube or GitHub, or ask Claude or ChatGPT, right from the bar.
 - **Scopes:** type `@tabs`, `@bookmarks` or `@history` and Space to search just one of them.
 - **Pinned tabs, one key away:** your pinned tabs sit at the top. <kbd>Alt</kbd>+<kbd>1</kbd> to <kbd>9</kbd> opens them.
-- **Actions:** type <kbd>&gt;</kbd> to pin, duplicate, move to a new window, close other tabs or reopen a closed one, or to open your browser's history, downloads, bookmarks, passwords, extensions or settings.
+- **Actions:** type <kbd>&gt;</kbd> to close, reload, mute, pin, bookmark or duplicate the tab you're on, move it to another window, close duplicate or other tabs, or reopen a closed one, or to open your browser's history, downloads, bookmarks, passwords, extensions or settings.
+- **Act on any result:** <kbd>Ctrl</kbd>+<kbd>K</kbd> (<kbd>⌘</kbd>+<kbd>K</kbd> on a Mac) or a right click opens a menu for the selected result: switch to it, close, move, pin or mute a tab, copy an address, or remove a page from your history.
 - **Stays out of the way:** the page dims behind the bar instead of being replaced, and <kbd>Esc</kbd> puts you back exactly where you were.
-- **Looks like your browser, or like you want:** light and dark follow the browser, with built-in themes, or make your own (colors, corners, font and density) and share it as a file.
+- **Looks like your browser, or like you want:** light and dark follow the browser, with built-in themes, or make your own (colors, corners, font and density) and share it as a file. Back up all your settings, themes and keywords to a file, and restore them on another computer.
 
 <table>
     <tr>
@@ -69,7 +70,9 @@ To open it with <kbd>Ctrl</kbd>+<kbd>T</kbd> instead of a blank tab, give it tha
 | <kbd>Enter</kbd> / <kbd>Shift</kbd>+<kbd>Enter</kbd> | Open in a new tab / in the current tab                                           |
 | <kbd>Alt</kbd>+<kbd>1</kbd>–<kbd>9</kbd>             | Open a pinned tab                                                                |
 | <kbd>Del</kbd>                                       | Close the selected open tab                                                      |
+| <kbd>Ctrl</kbd>+<kbd>K</kbd>                         | Menu for the selected result (<kbd>⌘</kbd>+<kbd>K</kbd> on a Mac)                |
 | <kbd>&gt;</kbd>                                      | Actions, and your browser's own pages                                            |
+| <kbd>@</kbd>                                         | Keywords, and searching only tabs, bookmarks or history                          |
 | <kbd>Esc</kbd>                                       | Close Aloft                                                                      |
 
 ## Privacy
