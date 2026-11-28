@@ -23,6 +23,8 @@ export const loadTabs: typeof loadTabsHere = import.meta.env.FIREFOX
       return tabs
     }
   : loadTabsHere
+export const loadWindows = call('loadWindows')
+export const isBookmarked = call('isBookmarked')
 export const searchHistory = call('searchHistory')
 export const loadRecentHistory = call('loadRecentHistory')
 export const searchBookmarks = call('searchBookmarks')
