@@ -1,0 +1,265 @@
+extName: Aloft – 탭과 방문 기록을 위한 명령 표시줄
+extShortName: Aloft
+extDescription: 탭, 방문 기록, 북마크를 빠르게 찾는 플로팅 명령 표시줄입니다.
+commandOpen: Aloft 열기
+commandOpenSecond: Aloft 열기(Ctrl+T 같은 두 번째 단축키)
+paletteLabel: Aloft
+palettePlaceholder: 검색어 또는 주소 입력
+placeholderActions: 작업 검색
+actionsNone: 일치하는 작업 없음
+placeholderTabs: 열린 탭 검색
+placeholderBookmarks: 북마크 검색
+placeholderHistory: 방문 기록 검색
+scopeNone: 찾은 항목 없음
+resultsLabel: 결과
+hintActions: 작업
+hintKeywords: 키워드
+hintClose: 닫기
+hintBack: 뒤로
+hintOptions: 옵션
+hintWhatsNew: $1의 새로운 기능
+openNewTab: 새 탭
+openHere: 현재 탭
+sectionOpenTabs: 열린 탭
+sectionHistory: 방문 기록
+sectionBookmarks: 북마크
+sectionRecentlyClosed: 최근에 닫은 탭
+sectionKeywords: 키워드
+sectionScopes: 범위 검색
+searchTheWeb: 웹 검색
+goToAddress: 주소로 이동
+actionSearch: 검색
+actionAsk: 질문
+actionChoose: 선택
+keywordSearch: $1 검색
+keywordAsk: $1에 질문
+keywordOpen: $1 열기
+keywordOfferHint: Space 또는 Tab을 눌러 여기에 입력
+actionOpen: 열기
+actionSwitch: 탭으로 전환
+actionRestore: 복원
+onboardingTitle: Aloft를 사용할 준비가 되었습니다
+onboardingShortcut: 어떤 페이지에서든 $1 키를 누르면 Aloft가 열립니다.
+onboardingNoShortcut: Aloft에 단축키가 설정되어 있지 않습니다. 어떤 페이지에서든 열 수 있도록 단축키를 설정하세요.
+onboardingChangeShortcut: 단축키 변경
+onboardingCtrlTTitle: $1 키로 열기
+onboardingCtrlTMoved: Aloft가 더 이상 새 탭을 대신하지 않습니다. 그렇게 하면 매번 빈 탭이 잠깐 표시되었기 때문입니다. 이제 Ctrl+T를 Aloft에 지정해야 Ctrl+T로 Aloft가 열리며, 아래 두 단계로 지정할 수 있습니다. 그전까지는 Aloft 자체 단축키로 열 수 있습니다.
+ctrlTBody: $1 키를 누르면 빈 탭 대신 현재 페이지 위에 Aloft를 열 수 있습니다. 이 설정은 브라우저에서 직접 해야 하며, 두 단계로 진행됩니다.
+ctrlTStepOpen: 브라우저의 확장 프로그램 단축키 설정을 엽니다.
+ctrlTStepSet: Aloft 아래에서 '$1' 항목을 찾아 입력란에서 $2 키를 누릅니다.
+ctrlTButton: 단축키 설정 열기
+ctrlTNote: $1 키도 계속 사용할 수 있습니다. 빈 탭을 열려면 Aloft에 > 새 탭을 입력하세요.
+ctrlTNoteNoShortcut: 빈 탭을 열려면 Aloft에 > 새 탭을 입력하세요.
+ctrlTDone: 완료되었습니다. 이제 $1 키를 누르면 현재 페이지 위에 Aloft가 열립니다. 빈 탭을 열려면 Aloft에 > 새 탭을 입력하세요.
+pinnedLabel: 고정됨
+pinnedHint: 1–9로 열기
+pinnedMenuLabel: $1 옵션
+pinnedAsleepTitle: $1(절전 중)
+menuOpen: 열기
+menuMoveLeft: 왼쪽으로 이동
+menuMoveRight: 오른쪽으로 이동
+menuUnpin: 고정 해제
+menuOpenNewTab: 새 탭에서 열기
+menuOpenHere: 현재 탭에서 열기
+menuCopyAddress: 주소 복사
+menuRemoveFromHistory: 방문 기록에서 삭제
+sectionActions: 작업
+actionRun: 실행
+actionClose: 닫기
+resultOtherWindow: 다른 창
+actionPin: 탭 고정
+actionUnpin: 탭 고정 해제
+actionDuplicate: 탭 복사
+actionNewTab: 새 탭
+actionNewWindow: 새 창
+actionMoveToNewWindow: 탭을 새 창으로 이동
+actionMoveToOtherWindow: 탭을 다른 창으로 이동
+actionMoveToWindow:
+  n: $1 탭이 있는 창으로 탭 이동(탭 $2개)
+actionCloseTab: 탭 닫기
+actionCloseOtherTabs: 다른 탭 닫기
+actionCloseDuplicateTabs: 중복된 탭 닫기
+actionReload: 새로고침
+actionBookmark: 이 페이지를 북마크에 추가
+actionRemoveBookmark: 북마크 삭제
+actionMute: 탭 음소거
+actionUnmute: 탭 음소거 해제
+actionReopenClosedTab: 닫은 탭 다시 열기
+actionOpenSettings: Aloft 설정
+actionHistory: 방문 기록
+actionDownloads: 다운로드
+actionBookmarks: 북마크
+actionPasswords: 비밀번호
+actionExtensions: 확장 프로그램
+actionExtensionShortcuts: 확장 프로그램 단축키
+actionBrowserSettings: 브라우저 설정
+actionClearBrowsingData: 인터넷 사용 기록 삭제
+settingsTitle: 설정
+settingsShortcut: 단축키
+settingsSectionsLabel: 설정 섹션
+settingsUpdated: Aloft가 $1 버전으로 업데이트되었습니다.
+settingsSeeWhatsNew: 새로운 기능 보기
+settingsPrivacy: 개인 정보 보호
+settingsPrivacyLocal: 데이터가 브라우저 밖으로 나가지 않습니다
+settingsPrivacyLocalNote: Aloft는 네트워크 요청을 보내지 않으며 분석이나 추적 기능도 없습니다. 검색어는 사용자가 선택할 때만 기본 검색엔진이나 키워드의 사이트로 전송됩니다.
+settingsPrivacyRead: Aloft가 열려 있는 동안에만 이 기기에서 읽기
+settingsPrivacyReadNote: 결과를 표시하기 위해 열린 탭, 방문 기록, 북마크, 최근에 닫은 탭을 읽습니다. 웹사이트는 Aloft나 Aloft에 표시된 내용을 읽을 수 없습니다.
+settingsPrivacySync: 설정이 브라우저와 동기화됨
+settingsPrivacySyncNote: 동기화를 사용 설정한 경우 설정, 테마, 키워드가 브라우저 프로필을 따라 동기화됩니다. 인터넷 사용 기록은 포함되지 않습니다.
+settingsPrivacyPolicy: 개인정보처리방침
+settingsPermissions: 권한 및 Aloft에 권한이 필요한 이유
+settingsFooterVersion: Aloft $1
+settingsFooterSource: GitHub의 소스 코드
+settingsFooterMadeBy: 만든 사람
+settingsWhatsNew: 새로운 기능
+settingsVersion: 현재 버전은 $1입니다.
+settingsEarlierVersions: 이전 버전
+settingsWhatsNewInAloft: Aloft에서 업데이트 알리기
+settingsWhatsNewInAloftNote: 업데이트 후 Aloft 하단에 새로운 기능 링크가 한 번 표시됩니다.
+settingsReleaseNew: 신규
+settingsPreview: 미리보기
+settingsPreviewScheme: 미리보기 모드
+settingsPreviewEditing: $1 미리보기 중, 아직 저장되지 않음
+settingsPreviewEditingUnnamed: 아직 저장되지 않은 테마 미리보기 중
+settingsPreviewNote: 실제 탭입니다. 여기서는 열리지 않습니다.
+settingsOpening: Aloft 열기
+settingsResults: 결과
+settingsEnterOpensIn: Enter 키로 결과를 열 위치
+settingsEnterNewTab: 새 탭
+settingsEnterCurrentTab: 현재 탭
+settingsEnterNote: Shift+Enter를 누르면 다른 쪽에서 열립니다.
+settingsSwitchToOpenTabs: 이미 열려 있는 페이지는 다시 열지 않고 해당 탭으로 전환
+settingsSources: 결과 표시 대상
+settingsLearnFromPicks: 선택한 항목에서 학습
+settingsLearnFromPicksNote: 같은 텍스트로 여러 번 선택한 페이지는 맨 위로 올라가므로 Enter 키로 열 수 있습니다. Aloft가 학습한 내용은 이 기기에만 저장되며 몇 주가 지나면 서서히 사라집니다.
+settingsForgetPicks: Aloft가 학습한 내용 삭제
+settingsForgetPicksNote: 이 기기에서 Aloft가 학습한 페이지를 모두 삭제합니다.
+settingsForgetPicksButton: 삭제
+settingsPicksForgotten: 삭제되었습니다.
+settingsBackup: 백업
+backupExport: 설정 백업
+backupExportNote: 설정, 테마, 키워드를 파일로 저장합니다. Aloft가 선택 항목에서 학습한 내용과 인터넷 사용 기록은 포함되지 않습니다.
+backupExportButton: 내보내기
+backupImport: 백업에서 복원
+backupImportNote: 저장하기 전에 변경될 내용을 확인할 수 있습니다. 백업의 테마와 키워드는 기존 항목에 추가됩니다.
+backupImportButton: 가져오기
+backupAsk: 이 백업을 복원하시겠습니까?
+backupReplacesSettings: 설정이 백업의 설정으로 바뀝니다.
+backupThemesAdded:
+  n: 테마 $1개를 추가합니다.
+backupThemesSkipped:
+  n: 테마 $1개는 브라우저 동기화 용량에 맞지 않아 제외됩니다.
+backupBuiltIns: 기본 제공 키워드는 백업과 같이 설정됩니다.
+backupKeywordsAdded:
+  n: 키워드 $1개를 추가합니다.
+backupKeywordsSkipped:
+  n: 키워드 $1개는 브라우저 동기화 용량에 맞지 않아 제외됩니다.
+backupKeywordsSwitchedOff:
+  n: 키워드 $1개가 다른 키워드와 겹치므로 새 키워드로 바꾸고 사용 중지합니다.
+backupNewer: 이 백업은 최신 버전의 Aloft에서 만든 것이므로 일부 내용이 적용되지 않을 수 있습니다.
+backupNothing: 이 백업은 현재 내용과 같으므로 복원할 항목이 없습니다.
+backupRestore: 복원
+backupCancel: 취소
+backupClose: 닫기
+backupRestored: 백업에서 복원했습니다.
+backupTooLarge: 파일이 너무 커서 Aloft 백업이 아닙니다.
+backupNotBackup: 이 파일은 Aloft 백업이 아닙니다. 백업은 Aloft 설정에서 내보낸 JSON 파일입니다.
+backupFailed: 브라우저에서 백업을 모두 저장하지 못했습니다. 잠시 후 다시 시도하세요.
+settingsShowPinned: 결과 위에 고정된 탭 표시
+settingsKeywords: 키워드
+settingsKeywordsNote: 키워드를 입력한 다음 Space 또는 Tab을 누르면 Aloft에서 사이트를 검색하거나 AI에 질문할 수 있습니다. Aloft에 @를 입력하면 모든 키워드가 표시되며, @로 시작하면 항상 사용할 수 있습니다. 입력한 내용은 사이트 주소의 일부가 되므로 방문 기록에 저장됩니다.
+keywordEdit: $1 수정
+keywordYours: 내 키워드
+keywordName: 이름
+keywordKeyword: 키워드
+keywordAddress: 주소(검색어가 들어갈 위치에 %s)
+keywordSave: 저장
+keywordCancel: 취소
+keywordDelete: 삭제
+keywordAdd: 키워드 추가
+keywordReset: 기본 제공 키워드 초기화
+keywordResetConfirm: 기본 제공 키워드를 처음 상태로 되돌리시겠습니까? 직접 추가한 키워드는 유지됩니다.
+keywordResetYes: 초기화
+keywordErrorName: 이름을 입력하세요.
+keywordErrorKeyword: 공백 없이 문자, 숫자, 점, 대시 또는 밑줄을 사용하세요.
+keywordErrorTaken: 다른 키워드에서 이미 사용 중입니다.
+keywordErrorUrl: 검색어가 들어갈 위치에 %s가 있는 http 또는 https 주소를 사용하세요.
+keywordErrorFull: 브라우저에서 동기화할 수 있는 용량을 초과합니다. 먼저 키워드를 삭제하거나 주소를 줄이세요.
+settingsAppearance: 모양
+settingsColorScheme: 색상 모드
+settingsSchemeSystem: 시스템 설정 사용
+settingsSchemeLight: 밝게
+settingsSchemeDark: 어둡게
+settingsLightTheme: 밝은 테마
+settingsDarkTheme: 어두운 테마
+settingsPosition: 위치
+settingsPositionUpperThird: 위쪽
+settingsPositionCenter: 가운데
+settingsFont: 글꼴
+settingsFontNote: 이 컴퓨터에 이미 있는 글꼴만 사용하며, Aloft는 아무것도 다운로드하지 않습니다.
+settingsFontSystem: 시스템
+settingsFontSans: 고딕
+settingsFontSerif: 명조
+settingsFontRounded: 둥근 글꼴
+settingsFontMono: 고정폭
+settingsFontCustom: 기타
+settingsFontName: 글꼴 이름
+settingsFontNameInvalid: 글꼴 이름에는 문자, 숫자, 공백, 점, 대시, 밑줄만 사용할 수 있습니다.
+settingsDensity: 밀도
+settingsDensityCompact: 좁게
+settingsDensityDefault: 기본
+settingsDensityComfortable: 넓게
+themeNew: 새 테마
+themeEditShort: 수정
+themeEditNamed: $1 수정
+themeImport: 테마 가져오기
+themeImportTooLarge: 파일이 너무 커서 테마가 아닙니다(최대 8 KB).
+themeImportNotJson: 이 파일은 테마가 아닙니다. 테마는 Aloft에서 내보낸 JSON 파일입니다.
+themeImportInvalid: 이 테마 파일에 빠진 항목이 있거나 Aloft에서 사용할 수 없는 값이 있습니다.
+themeCopyName: $1 사본
+themeEditTitle: 테마 수정
+themeNewTitle: 새 테마
+themeBack: 뒤로
+themeForLight: 밝은 테마
+themeForDark: 어두운 테마
+themeGroupSurfaces: 배경
+themeGroupText: 텍스트
+themeGroupAccent: 강조 색상
+themeGroupCorners: 모서리
+themeColorPanelNote: Aloft 전체의 배경
+themeColorSelectedNote: 강조 표시된 행과 마우스를 올린 타일
+themeColorBorderNote: 테두리와 구분선
+themeColorTextNote: 제목과 입력한 텍스트
+themeColorMutedNote: 주소, 힌트, 라벨
+themeColorAccentNote: 칩, 포커스 링, 선택 표시
+themeContrastOk: $1:1
+themeContrastLow: $1:1, 읽기 어려움
+themeContrastHint: 배경, 선택된 행, 설정 페이지에 대한 대비입니다. 작은 텍스트는 4.5:1 이상이어야 읽기 쉽습니다.
+themeRadiusSquare: 직각
+themeRadiusSoft: 약간 둥글게
+themeRadiusRound: 둥글게
+themeRadiusRounder: 더 둥글게
+themeName: 이름
+themeColorPanel: 배경
+themeColorSelected: 선택된 행
+themeColorBorder: 테두리
+themeColorText: 텍스트
+themeColorMuted: 보조 텍스트
+themeColorAccent: 강조 색상
+themeColorPick: $1 선택
+themeRadius: 모서리 반경
+themeRadiusValue: $1 px
+themeSave: 테마 저장
+themeExport: 내보내기
+themeDelete: 테마 삭제
+themeDeleteAsk: 이 테마를 삭제하시겠습니까? 동기화된 모든 기기에서 삭제됩니다.
+themeDiscardAsk: 저장하지 않고 나가시겠습니까? 이 테마의 변경사항이 사라집니다.
+themeDiscard: 변경사항 삭제
+themeKeep: 계속 수정
+themeTooMany: 이 테마를 저장할 공간이 없습니다. Aloft에는 테마를 16개까지 저장할 수 있으며, 브라우저 동기화 용량 안에 맞아야 합니다. 사용하지 않는 테마를 삭제하세요.
+themeSaveFailed: 브라우저에서 테마를 저장하지 못했습니다. 잠시 후 다시 시도하세요.
+themeSavedLight: $1을(를) 밝은 테마로 저장했습니다.
+themeSavedDark: $1을(를) 어두운 테마로 저장했습니다.
+themeAtLimit: 테마가 Aloft에서 저장할 수 있는 최대 개수인 16개입니다. 다른 테마를 추가하거나 가져오려면 하나를 삭제하세요.
+themeImportInvalidField: 이 테마 파일에 Aloft에서 사용할 수 없는 값($1)이 있습니다.
+settingsBlur: Aloft 뒤의 페이지 흐리게 표시

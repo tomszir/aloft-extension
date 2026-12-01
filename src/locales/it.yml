@@ -1,0 +1,271 @@
+extName: Aloft – Barra dei comandi per schede e cronologia
+extShortName: Aloft
+extDescription: Una barra dei comandi mobile per le tue schede, la cronologia e i preferiti.
+commandOpen: Apri Aloft
+commandOpenSecond: Apri Aloft (seconda scorciatoia, come Ctrl+T)
+paletteLabel: Aloft
+palettePlaceholder: Cerca o inserisci un indirizzo
+placeholderActions: Cerca azioni
+actionsNone: Nessuna azione corrispondente
+placeholderTabs: Cerca nelle schede aperte
+placeholderBookmarks: Cerca nei preferiti
+placeholderHistory: Cerca nella cronologia
+scopeNone: Nessun risultato
+resultsLabel: Risultati
+hintActions: Azioni
+hintKeywords: Parole chiave
+hintClose: Chiudi
+hintBack: Indietro
+hintOptions: Opzioni
+hintWhatsNew: Novità $1
+openNewTab: Nuova scheda
+openHere: Qui
+sectionOpenTabs: Schede aperte
+sectionHistory: Cronologia
+sectionBookmarks: Preferiti
+sectionRecentlyClosed: Chiuse di recente
+sectionKeywords: Parole chiave
+sectionScopes: Cerca solo in
+searchTheWeb: Cerca sul Web
+goToAddress: Vai all'indirizzo
+actionSearch: Cerca
+actionAsk: Chiedi
+actionChoose: Scegli
+keywordSearch: Cerca su $1
+keywordAsk: Chiedi a $1
+keywordOpen: Apri $1
+keywordOfferHint: Spazio o Tab per scrivere qui
+actionOpen: Apri
+actionSwitch: Passa alla scheda
+actionRestore: Ripristina
+onboardingTitle: Aloft è pronto
+onboardingShortcut: Premi $1 su qualsiasi pagina per aprire Aloft.
+onboardingNoShortcut: Aloft non ha una scorciatoia impostata. Scegline una per aprirlo da qualsiasi pagina.
+onboardingChangeShortcut: Cambia scorciatoia
+onboardingCtrlTTitle: Apri con $1
+onboardingCtrlTMoved: Aloft non sostituisce più le nuove schede, perché ogni volta mostrava per un attimo una scheda vuota. Ora Ctrl+T apre Aloft solo dopo che lo assegni ad Aloft, con i due passaggi qui sotto. Fino ad allora, Aloft si apre comunque con la sua scorciatoia.
+ctrlTBody: $1 può aprire Aloft sopra la pagina in cui ti trovi invece di una scheda vuota. I browser ti permettono di impostarlo solo da te, in due passaggi.
+ctrlTStepOpen: Apri le scorciatoie per le estensioni del browser.
+ctrlTStepSet: Trova "$1" sotto Aloft e premi $2 nella relativa casella.
+ctrlTButton: Apri impostazioni scorciatoie
+ctrlTNote: Anche $1 continua a funzionare. Per una scheda vuota, digita > nuova scheda in Aloft.
+ctrlTNoteNoShortcut: Per una scheda vuota, digita > nuova scheda in Aloft.
+ctrlTDone: Fatto. $1 apre Aloft sopra la pagina in cui ti trovi. Per una scheda vuota, digita > nuova scheda in Aloft.
+pinnedLabel: Bloccate
+pinnedHint: 1–9 per aprire
+pinnedMenuLabel: Opzioni per $1
+pinnedAsleepTitle: $1 (sospesa)
+menuOpen: Apri
+menuMoveLeft: Sposta a sinistra
+menuMoveRight: Sposta a destra
+menuUnpin: Sblocca
+menuOpenNewTab: Apri in una nuova scheda
+menuOpenHere: Apri in questa scheda
+menuCopyAddress: Copia indirizzo
+menuRemoveFromHistory: Rimuovi dalla cronologia
+sectionActions: Azioni
+actionRun: Esegui
+actionClose: Chiudi
+resultOtherWindow: Altra finestra
+actionPin: Blocca scheda
+actionUnpin: Sblocca scheda
+actionDuplicate: Duplica scheda
+actionNewTab: Nuova scheda
+actionNewWindow: Nuova finestra
+actionMoveToNewWindow: Sposta scheda in una nuova finestra
+actionMoveToOtherWindow: Sposta scheda in un'altra finestra
+actionMoveToWindow:
+  1: Sposta scheda nella finestra con $1 (1 scheda)
+  n: Sposta scheda nella finestra con $1 ($2 schede)
+actionCloseTab: Chiudi scheda
+actionCloseOtherTabs: Chiudi altre schede
+actionCloseDuplicateTabs: Chiudi schede duplicate
+actionReload: Ricarica
+actionBookmark: Aggiungi pagina ai preferiti
+actionRemoveBookmark: Rimuovi dai preferiti
+actionMute: Disattiva audio scheda
+actionUnmute: Riattiva audio scheda
+actionReopenClosedTab: Riapri scheda chiusa
+actionOpenSettings: Impostazioni di Aloft
+actionHistory: Cronologia
+actionDownloads: Download
+actionBookmarks: Preferiti
+actionPasswords: Password
+actionExtensions: Estensioni
+actionExtensionShortcuts: Scorciatoie delle estensioni
+actionBrowserSettings: Impostazioni del browser
+actionClearBrowsingData: Cancella dati di navigazione
+settingsTitle: Impostazioni
+settingsShortcut: Scorciatoia da tastiera
+settingsSectionsLabel: Sezioni delle impostazioni
+settingsUpdated: Aloft è stato aggiornato alla versione $1.
+settingsSeeWhatsNew: Scopri le novità
+settingsPrivacy: Privacy
+settingsPrivacyLocal: Niente esce dal tuo browser
+settingsPrivacyLocalNote: Aloft non effettua richieste di rete e non ha analisi né tracciamento. Una ricerca va al tuo motore di ricerca predefinito, o al sito di una parola chiave, solo quando la scegli.
+settingsPrivacyRead: Letti su questo dispositivo, solo mentre Aloft è aperto
+settingsPrivacyReadNote: Le tue schede aperte, la cronologia, i preferiti e le schede chiuse di recente, per mostrare i risultati. I siti web non possono leggere Aloft né ciò che mostra.
+settingsPrivacySync: Le impostazioni si sincronizzano con il browser
+settingsPrivacySyncNote: Le tue impostazioni, i temi e le parole chiave seguono il tuo profilo del browser se hai attivato la sincronizzazione. Non contengono dati di navigazione.
+settingsPrivacyPolicy: Informativa sulla privacy
+settingsPermissions: Autorizzazioni e perché servono ad Aloft
+settingsFooterVersion: Aloft $1
+settingsFooterSource: Codice sorgente su GitHub
+settingsFooterMadeBy: Creato da
+settingsWhatsNew: Novità
+settingsVersion: Hai la versione $1.
+settingsEarlierVersions: Versioni precedenti
+settingsWhatsNewInAloft: Segnala gli aggiornamenti in Aloft
+settingsWhatsNewInAloftNote: Dopo un aggiornamento, un link alle novità compare una volta in fondo ad Aloft.
+settingsReleaseNew: Nuovo
+settingsPreview: Anteprima
+settingsPreviewScheme: Anteprima in
+settingsPreviewEditing: Anteprima di $1, non ancora salvato
+settingsPreviewEditingUnnamed: Anteprima di un tema non ancora salvato
+settingsPreviewNote: Le tue schede reali. Da qui non si apre nulla.
+settingsOpening: Apertura di Aloft
+settingsResults: Risultati
+settingsEnterOpensIn: Invio apre un risultato in
+settingsEnterNewTab: Una nuova scheda
+settingsEnterCurrentTab: La scheda corrente
+settingsEnterNote: Shift+Enter lo apre nell'altra.
+settingsSwitchToOpenTabs: Passa a una pagina già aperta invece di aprirla di nuovo
+settingsSources: Mostra risultati da
+settingsLearnFromPicks: Impara dalle tue scelte
+settingsLearnFromPicksNote: Una pagina che scegli più volte per lo stesso testo sale in cima, così Invio la apre. Ciò che Aloft impara resta su questo dispositivo e svanisce dopo qualche settimana.
+settingsForgetPicks: Dimentica ciò che Aloft ha imparato
+settingsForgetPicksNote: Cancella tutte le pagine che Aloft ha imparato su questo dispositivo.
+settingsForgetPicksButton: Dimentica
+settingsPicksForgotten: Dimenticato.
+settingsBackup: Backup
+backupExport: Fai il backup delle impostazioni
+backupExportNote: Le tue impostazioni, i temi e le parole chiave, salvati in un file. Non contiene nulla di ciò che Aloft ha imparato dalle tue scelte, né dati di navigazione.
+backupExportButton: Esporta
+backupImport: Ripristina da un backup
+backupImportNote: Vedi cosa cambia prima che venga salvato qualcosa. I temi e le parole chiave del backup si aggiungono ai tuoi.
+backupImportButton: Importa
+backupAsk: Ripristinare questo backup?
+backupReplacesSettings: Le tue impostazioni vengono sostituite da quelle del backup.
+backupThemesAdded:
+  1: Aggiunge 1 tema.
+  n: Aggiunge $1 temi.
+backupThemesSkipped:
+  1: 1 tema non rientra in ciò che il browser sincronizza e viene escluso.
+  n: $1 temi non rientrano in ciò che il browser sincronizza e vengono esclusi.
+backupBuiltIns: Le parole chiave integrate vengono impostate come nel backup.
+backupKeywordsAdded:
+  1: Aggiunge 1 parola chiave.
+  n: Aggiunge $1 parole chiave.
+backupKeywordsSkipped:
+  1: 1 parola chiave non rientra in ciò che il browser sincronizza e viene esclusa.
+  n: $1 parole chiave non rientrano in ciò che il browser sincronizza e vengono escluse.
+backupKeywordsSwitchedOff:
+  1: 1 parola chiave è in conflitto con un'altra, quindi viene disattivata con una nuova parola chiave.
+  n: $1 parole chiave sono in conflitto con altre, quindi vengono disattivate con nuove parole chiave.
+backupNewer: Questo backup proviene da una versione più recente di Aloft, quindi una parte potrebbe non essere trasferita.
+backupNothing: Questo backup corrisponde a ciò che hai già, quindi non c'è nulla da ripristinare.
+backupRestore: Ripristina
+backupCancel: Annulla
+backupClose: Chiudi
+backupRestored: Ripristinato dal backup.
+backupTooLarge: Il file è troppo grande per essere un backup di Aloft.
+backupNotBackup: Il file non è un backup di Aloft. I backup sono file JSON esportati dalle impostazioni di Aloft.
+backupFailed: Il browser non ha salvato tutto il backup. Riprova tra un minuto.
+settingsShowPinned: Mostra le schede bloccate sopra i risultati
+settingsKeywords: Parole chiave
+settingsKeywordsNote: Digita una parola chiave, poi Spazio o Tab, per cercare in un sito o chiedere a un'IA da Aloft. Digita @ in Aloft per vederle tutte; iniziare con @ funziona sempre. Ciò che digiti diventa parte dell'indirizzo del sito, quindi viene salvato nella cronologia.
+keywordEdit: Modifica $1
+keywordYours: Le tue
+keywordName: Nome
+keywordKeyword: Parola chiave
+keywordAddress: Indirizzo, con %s al posto della ricerca
+keywordSave: Salva
+keywordCancel: Annulla
+keywordDelete: Elimina
+keywordAdd: Aggiungi parola chiave
+keywordReset: Ripristina parole chiave integrate
+keywordResetConfirm: Riportare le parole chiave integrate allo stato originale? Le tue restano.
+keywordResetYes: Ripristina
+keywordErrorName: Dagli un nome.
+keywordErrorKeyword: Usa lettere, cifre, punti, trattini o trattini bassi, senza spazi.
+keywordErrorTaken: Un'altra parola chiave usa già questa.
+keywordErrorUrl: Usa un indirizzo http o https con %s al posto della ricerca.
+keywordErrorFull: È più di quanto il browser possa sincronizzare. Rimuovi prima una parola chiave o accorcia un indirizzo.
+settingsAppearance: Aspetto
+settingsColorScheme: Combinazione di colori
+settingsSchemeSystem: Come il sistema
+settingsSchemeLight: Chiaro
+settingsSchemeDark: Scuro
+settingsLightTheme: Tema chiaro
+settingsDarkTheme: Tema scuro
+settingsPosition: Posizione
+settingsPositionUpperThird: Terzo superiore
+settingsPositionCenter: Centro
+settingsFont: Carattere
+settingsFontNote: Solo i caratteri già presenti su questo computer; Aloft non scarica nulla.
+settingsFontSystem: Sistema
+settingsFontSans: Sans serif
+settingsFontSerif: Serif
+settingsFontRounded: Arrotondato
+settingsFontMono: Mono
+settingsFontCustom: Altro
+settingsFontName: Nome del carattere
+settingsFontNameInvalid: I nomi dei caratteri possono contenere solo lettere, cifre, spazi, punti, trattini e trattini bassi.
+settingsDensity: Densità
+settingsDensityCompact: Compatta
+settingsDensityDefault: Predefinita
+settingsDensityComfortable: Ampia
+themeNew: Nuovo tema
+themeEditShort: Modifica
+themeEditNamed: Modifica $1
+themeImport: Importa tema
+themeImportTooLarge: Il file è troppo grande per essere un tema (al massimo 8 KB).
+themeImportNotJson: Il file non è un tema. I temi sono file JSON esportati da Aloft.
+themeImportInvalid: Al file del tema manca qualcosa, oppure ha un valore che Aloft non può usare.
+themeCopyName: $1 copia
+themeEditTitle: Modifica tema
+themeNewTitle: Nuovo tema
+themeBack: Indietro
+themeForLight: Un tema chiaro
+themeForDark: Un tema scuro
+themeGroupSurfaces: Superfici
+themeGroupText: Testo
+themeGroupAccent: Accento
+themeGroupCorners: Angoli
+themeColorPanelNote: Dietro a tutto in Aloft
+themeColorSelectedNote: La riga evidenziata e i riquadri sotto il mouse
+themeColorBorderNote: Bordi e divisori
+themeColorTextNote: I titoli e ciò che digiti
+themeColorMutedNote: Indirizzi, suggerimenti ed etichette
+themeColorAccentNote: Chip, contorni di focus e indicatore di selezione
+themeContrastOk: $1:1
+themeContrastLow: $1:1, difficile da leggere
+themeContrastHint: Contrasto sullo sfondo, sulla riga selezionata e sulla pagina delle impostazioni; il testo piccolo richiede 4,5:1 per essere facile da leggere.
+themeRadiusSquare: Squadrati
+themeRadiusSoft: Morbidi
+themeRadiusRound: Arrotondati
+themeRadiusRounder: Più arrotondati
+themeName: Nome
+themeColorPanel: Sfondo
+themeColorSelected: Riga selezionata
+themeColorBorder: Bordo
+themeColorText: Testo
+themeColorMuted: Testo secondario
+themeColorAccent: Accento
+themeColorPick: "Scegli colore: $1"
+themeRadius: Raggio degli angoli
+themeRadiusValue: $1 px
+themeSave: Salva tema
+themeExport: Esporta
+themeDelete: Elimina tema
+themeDeleteAsk: Eliminare questo tema? Scompare da tutti i dispositivi che sincronizzi.
+themeDiscardAsk: Uscire senza salvare? Le modifiche a questo tema andranno perse.
+themeDiscard: Annulla modifiche
+themeKeep: Continua a modificare
+themeTooMany: Non c'è spazio per questo tema. Aloft ne conserva fino a 16, e devono rientrare in ciò che il browser sincronizza. Eliminane uno che non usi.
+themeSaveFailed: Il browser non ha salvato il tema. Riprova tra un minuto.
+themeSavedLight: $1 salvato come tema chiaro.
+themeSavedDark: $1 salvato come tema scuro.
+themeAtLimit: Hai 16 temi, il massimo che Aloft conserva. Eliminane uno per aggiungerne o importarne un altro.
+themeImportInvalidField: Il file del tema ha un valore che Aloft non può usare ($1).
+settingsBlur: Sfoca la pagina dietro Aloft

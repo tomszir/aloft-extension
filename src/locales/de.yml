@@ -1,0 +1,271 @@
+extName: Aloft – Befehlsleiste für Tabs & Verlauf
+extShortName: Aloft
+extDescription: Eine schwebende Befehlsleiste für Ihre Tabs, Ihren Verlauf und Ihre Lesezeichen.
+commandOpen: Aloft öffnen
+commandOpenSecond: Aloft öffnen (zweite Tastenkombination, z. B. Ctrl+T)
+paletteLabel: Aloft
+palettePlaceholder: Suchen oder Adresse eingeben
+placeholderActions: Aktionen suchen
+actionsNone: Keine passenden Aktionen
+placeholderTabs: Offene Tabs suchen
+placeholderBookmarks: Lesezeichen suchen
+placeholderHistory: Verlauf suchen
+scopeNone: Nichts gefunden
+resultsLabel: Ergebnisse
+hintActions: Aktionen
+hintKeywords: Suchkürzel
+hintClose: Schließen
+hintBack: Zurück
+hintOptions: Optionen
+hintWhatsNew: Neu in $1
+openNewTab: Neuer Tab
+openHere: Hier
+sectionOpenTabs: Offene Tabs
+sectionHistory: Verlauf
+sectionBookmarks: Lesezeichen
+sectionRecentlyClosed: Kürzlich geschlossen
+sectionKeywords: Suchkürzel
+sectionScopes: Nur suchen in
+searchTheWeb: Im Web suchen
+goToAddress: Adresse aufrufen
+actionSearch: Suchen
+actionAsk: Fragen
+actionChoose: Auswählen
+keywordSearch: $1 durchsuchen
+keywordAsk: $1 fragen
+keywordOpen: $1 öffnen
+keywordOfferHint: Leertaste oder Tab, um hier zu tippen
+actionOpen: Öffnen
+actionSwitch: Zum Tab wechseln
+actionRestore: Wiederherstellen
+onboardingTitle: Aloft ist bereit
+onboardingShortcut: Drücken Sie auf jeder Seite $1, um Aloft zu öffnen.
+onboardingNoShortcut: Für Aloft ist keine Tastenkombination festgelegt. Wählen Sie eine, um Aloft auf jeder Seite zu öffnen.
+onboardingChangeShortcut: Tastenkombination ändern
+onboardingCtrlTTitle: Mit $1 öffnen
+onboardingCtrlTMoved: Aloft übernimmt keine neuen Tabs mehr, denn dabei war jedes Mal kurz ein leerer Tab zu sehen. Ctrl+T öffnet Aloft jetzt erst, wenn Sie die Tastenkombination Aloft zuweisen. Das geht in zwei Schritten weiter unten. Bis dahin öffnet die eigene Tastenkombination von Aloft es weiterhin.
+ctrlTBody: $1 kann Aloft über der aktuellen Seite öffnen statt einen leeren Tab. Browser lassen Sie das nur selbst festlegen, in zwei Schritten.
+ctrlTStepOpen: Öffnen Sie die Tastenkombinationen für Erweiterungen in Ihrem Browser.
+ctrlTStepSet: Suchen Sie „$1“ unter Aloft und drücken Sie $2 in dessen Feld.
+ctrlTButton: Tastenkombinationen öffnen
+ctrlTNote: $1 funktioniert weiterhin. Für einen leeren Tab geben Sie in Aloft > Neuer Tab ein.
+ctrlTNoteNoShortcut: Für einen leeren Tab geben Sie in Aloft > Neuer Tab ein.
+ctrlTDone: Fertig. $1 öffnet Aloft über der aktuellen Seite. Für einen leeren Tab geben Sie in Aloft > Neuer Tab ein.
+pinnedLabel: Angepinnt
+pinnedHint: 1–9 zum Öffnen
+pinnedMenuLabel: Optionen für $1
+pinnedAsleepTitle: $1 (inaktiv)
+menuOpen: Öffnen
+menuMoveLeft: Nach links
+menuMoveRight: Nach rechts
+menuUnpin: Loslösen
+menuOpenNewTab: In neuem Tab öffnen
+menuOpenHere: In diesem Tab öffnen
+menuCopyAddress: Adresse kopieren
+menuRemoveFromHistory: Aus dem Verlauf entfernen
+sectionActions: Aktionen
+actionRun: Ausführen
+actionClose: Schließen
+resultOtherWindow: Anderes Fenster
+actionPin: Tab anpinnen
+actionUnpin: Tab loslösen
+actionDuplicate: Tab duplizieren
+actionNewTab: Neuer Tab
+actionNewWindow: Neues Fenster
+actionMoveToNewWindow: Tab in neues Fenster verschieben
+actionMoveToOtherWindow: Tab in anderes Fenster verschieben
+actionMoveToWindow:
+  1: Tab in das Fenster mit $1 verschieben (1 Tab)
+  n: Tab in das Fenster mit $1 verschieben ($2 Tabs)
+actionCloseTab: Tab schließen
+actionCloseOtherTabs: Andere Tabs schließen
+actionCloseDuplicateTabs: Doppelte Tabs schließen
+actionReload: Neu laden
+actionBookmark: Lesezeichen für diese Seite hinzufügen
+actionRemoveBookmark: Lesezeichen entfernen
+actionMute: Tab stummschalten
+actionUnmute: Stummschaltung für Tab aufheben
+actionReopenClosedTab: Geschlossenen Tab wieder öffnen
+actionOpenSettings: Aloft-Einstellungen
+actionHistory: Verlauf
+actionDownloads: Downloads
+actionBookmarks: Lesezeichen
+actionPasswords: Passwörter
+actionExtensions: Erweiterungen
+actionExtensionShortcuts: Tastenkombinationen für Erweiterungen
+actionBrowserSettings: Browsereinstellungen
+actionClearBrowsingData: Browserdaten löschen
+settingsTitle: Einstellungen
+settingsShortcut: Tastenkombination
+settingsSectionsLabel: Bereiche der Einstellungen
+settingsUpdated: Aloft wurde auf $1 aktualisiert.
+settingsSeeWhatsNew: Neuerungen ansehen
+settingsPrivacy: Datenschutz
+settingsPrivacyLocal: Nichts verlässt Ihren Browser
+settingsPrivacyLocalNote: Aloft stellt keine Netzwerkanfragen und nutzt weder Analysen noch Tracking. Eine Suche geht nur dann an Ihre Standardsuchmaschine oder die Website eines Suchkürzels, wenn Sie sie auswählen.
+settingsPrivacyRead: Auf diesem Gerät gelesen, nur während Aloft geöffnet ist
+settingsPrivacyReadNote: Ihre offenen Tabs, Ihr Verlauf, Ihre Lesezeichen und kürzlich geschlossenen Tabs, um Ergebnisse anzuzeigen. Websites können Aloft und alles, was es anzeigt, nicht lesen.
+settingsPrivacySync: Einstellungen werden mit Ihrem Browser synchronisiert
+settingsPrivacySyncNote: Ihre Einstellungen, Designs und Suchkürzel folgen Ihrem Browserprofil, wenn Sie die Synchronisierung aktiviert haben. Sie enthalten keine Browserdaten.
+settingsPrivacyPolicy: Datenschutzerklärung
+settingsPermissions: Berechtigungen und warum Aloft sie braucht
+settingsFooterVersion: Aloft $1
+settingsFooterSource: Quellcode auf GitHub
+settingsFooterMadeBy: Erstellt von
+settingsWhatsNew: Neuerungen
+settingsVersion: Sie haben Version $1.
+settingsEarlierVersions: Frühere Versionen
+settingsWhatsNewInAloft: Updates in Aloft erwähnen
+settingsWhatsNewInAloftNote: Nach einem Update erscheint unten in Aloft einmal ein Link zu den Neuerungen.
+settingsReleaseNew: Neu
+settingsPreview: Vorschau
+settingsPreviewScheme: Vorschau in
+settingsPreviewEditing: Vorschau von $1, noch nicht gespeichert
+settingsPreviewEditingUnnamed: Vorschau eines noch nicht gespeicherten Designs
+settingsPreviewNote: Ihre echten Tabs. Von hier aus öffnet sich nichts.
+settingsOpening: Aloft öffnen
+settingsResults: Ergebnisse
+settingsEnterOpensIn: Enter öffnet ein Ergebnis in
+settingsEnterNewTab: Einem neuen Tab
+settingsEnterCurrentTab: Dem aktuellen Tab
+settingsEnterNote: Shift+Enter öffnet es im jeweils anderen.
+settingsSwitchToOpenTabs: Zu einer bereits geöffneten Seite wechseln, statt sie erneut zu öffnen
+settingsSources: Ergebnisse anzeigen aus
+settingsLearnFromPicks: Aus Ihrer Auswahl lernen
+settingsLearnFromPicksNote: Eine Seite, die Sie mehrmals für denselben Text auswählen, rückt nach oben, damit Enter sie öffnet. Was Aloft lernt, bleibt auf diesem Gerät und verblasst nach einigen Wochen.
+settingsForgetPicks: Gelerntes vergessen
+settingsForgetPicksNote: Löscht alle Seiten, die Aloft auf diesem Gerät gelernt hat.
+settingsForgetPicksButton: Vergessen
+settingsPicksForgotten: Vergessen.
+settingsBackup: Sicherung
+backupExport: Einstellungen sichern
+backupExportNote: Ihre Einstellungen, Designs und Suchkürzel, als Datei gespeichert. Sie enthält nichts, was Aloft aus Ihrer Auswahl gelernt hat, und keine Browserdaten.
+backupExportButton: Exportieren
+backupImport: Aus Sicherung wiederherstellen
+backupImportNote: Sie sehen, was sich ändert, bevor etwas gespeichert wird. Designs und Suchkürzel aus der Sicherung werden zu Ihren hinzugefügt.
+backupImportButton: Importieren
+backupAsk: Diese Sicherung wiederherstellen?
+backupReplacesSettings: Ihre Einstellungen werden durch die der Sicherung ersetzt.
+backupThemesAdded:
+  1: Fügt 1 Design hinzu.
+  n: Fügt $1 Designs hinzu.
+backupThemesSkipped:
+  1: 1 Design passt nicht in das, was Ihr Browser synchronisiert, und wird ausgelassen.
+  n: $1 Designs passen nicht in das, was Ihr Browser synchronisiert, und werden ausgelassen.
+backupBuiltIns: Die integrierten Suchkürzel werden wie in der Sicherung eingestellt.
+backupKeywordsAdded:
+  1: Fügt 1 Suchkürzel hinzu.
+  n: Fügt $1 Suchkürzel hinzu.
+backupKeywordsSkipped:
+  1: 1 Suchkürzel passt nicht in das, was Ihr Browser synchronisiert, und wird ausgelassen.
+  n: $1 Suchkürzel passen nicht in das, was Ihr Browser synchronisiert, und werden ausgelassen.
+backupKeywordsSwitchedOff:
+  1: 1 Suchkürzel kollidiert mit einem anderen und wird daher unter einem neuen Kürzel deaktiviert.
+  n: $1 Suchkürzel kollidieren mit anderen und werden daher unter neuen Kürzeln deaktiviert.
+backupNewer: Diese Sicherung stammt aus einer neueren Version von Aloft, daher wird eventuell nicht alles übernommen.
+backupNothing: Diese Sicherung entspricht Ihrem aktuellen Stand, es gibt also nichts wiederherzustellen.
+backupRestore: Wiederherstellen
+backupCancel: Abbrechen
+backupClose: Schließen
+backupRestored: Aus der Sicherung wiederhergestellt.
+backupTooLarge: Diese Datei ist zu groß für eine Aloft-Sicherung.
+backupNotBackup: Diese Datei ist keine Aloft-Sicherung. Sicherungen sind JSON-Dateien, die aus den Einstellungen von Aloft exportiert wurden.
+backupFailed: Ihr Browser hat die Sicherung gerade nicht vollständig gespeichert. Versuchen Sie es in einer Minute noch einmal.
+settingsShowPinned: Angepinnte Tabs über den Ergebnissen anzeigen
+settingsKeywords: Suchkürzel
+settingsKeywordsNote: Geben Sie ein Suchkürzel ein, dann Leertaste oder Tab, um in Aloft eine Website zu durchsuchen oder eine KI zu fragen. Geben Sie in Aloft @ ein, um alle zu sehen; ein vorangestelltes @ funktioniert immer. Ihre Eingabe wird Teil der Adresse der Website und daher in Ihrem Verlauf gespeichert.
+keywordEdit: $1 bearbeiten
+keywordYours: Eigene
+keywordName: Name
+keywordKeyword: Kürzel
+keywordAddress: Adresse, mit %s an der Stelle des Suchbegriffs
+keywordSave: Speichern
+keywordCancel: Abbrechen
+keywordDelete: Löschen
+keywordAdd: Suchkürzel hinzufügen
+keywordReset: Integrierte Suchkürzel zurücksetzen
+keywordResetConfirm: Integrierte Suchkürzel auf den Auslieferungszustand zurücksetzen? Ihre eigenen bleiben erhalten.
+keywordResetYes: Zurücksetzen
+keywordErrorName: Geben Sie einen Namen ein.
+keywordErrorKeyword: Verwenden Sie Buchstaben, Ziffern, Punkte, Binde- oder Unterstriche, ohne Leerzeichen.
+keywordErrorTaken: Ein anderes Suchkürzel verwendet dies bereits.
+keywordErrorUrl: Verwenden Sie eine http- oder https-Adresse mit %s an der Stelle des Suchbegriffs.
+keywordErrorFull: Das ist mehr, als Ihr Browser synchronisieren kann. Entfernen Sie zuerst ein Suchkürzel oder kürzen Sie eine Adresse.
+settingsAppearance: Darstellung
+settingsColorScheme: Farbschema
+settingsSchemeSystem: Wie System
+settingsSchemeLight: Hell
+settingsSchemeDark: Dunkel
+settingsLightTheme: Helles Design
+settingsDarkTheme: Dunkles Design
+settingsPosition: Position
+settingsPositionUpperThird: Oberes Drittel
+settingsPositionCenter: Mitte
+settingsFont: Schriftart
+settingsFontNote: Nur Schriftarten, die schon auf diesem Computer sind; Aloft lädt nichts herunter.
+settingsFontSystem: System
+settingsFontSans: Serifenlos
+settingsFontSerif: Mit Serifen
+settingsFontRounded: Abgerundet
+settingsFontMono: Mono
+settingsFontCustom: Andere
+settingsFontName: Name der Schriftart
+settingsFontNameInvalid: Namen von Schriftarten dürfen nur Buchstaben, Ziffern, Leerzeichen, Punkte, Binde- und Unterstriche enthalten.
+settingsDensity: Dichte
+settingsDensityCompact: Kompakt
+settingsDensityDefault: Standard
+settingsDensityComfortable: Großzügig
+themeNew: Neues Design
+themeEditShort: Bearbeiten
+themeEditNamed: $1 bearbeiten
+themeImport: Design importieren
+themeImportTooLarge: Diese Datei ist zu groß für ein Design (höchstens 8 KB).
+themeImportNotJson: Diese Datei ist kein Design. Designs sind JSON-Dateien, die aus Aloft exportiert wurden.
+themeImportInvalid: In dieser Design-Datei fehlt etwas oder sie enthält einen Wert, den Aloft nicht verwenden kann.
+themeCopyName: $1 Kopie
+themeEditTitle: Design bearbeiten
+themeNewTitle: Neues Design
+themeBack: Zurück
+themeForLight: Ein helles Design
+themeForDark: Ein dunkles Design
+themeGroupSurfaces: Flächen
+themeGroupText: Text
+themeGroupAccent: Akzent
+themeGroupCorners: Ecken
+themeColorPanelNote: Hinter allem in Aloft
+themeColorSelectedNote: Die hervorgehobene Zeile und Kacheln unter der Maus
+themeColorBorderNote: Ränder und Trennlinien
+themeColorTextNote: Titel und Ihre Eingabe
+themeColorMutedNote: Adressen, Hinweise und Beschriftungen
+themeColorAccentNote: Chips, Fokusrahmen und die Auswahlmarkierung
+themeContrastOk: $1:1
+themeContrastLow: $1:1, schwer lesbar
+themeContrastHint: Kontrast auf dem Hintergrund, der ausgewählten Zeile und der Einstellungsseite; kleiner Text braucht 4,5:1, um gut lesbar zu sein.
+themeRadiusSquare: Eckig
+themeRadiusSoft: Weich
+themeRadiusRound: Rund
+themeRadiusRounder: Runder
+themeName: Name
+themeColorPanel: Hintergrund
+themeColorSelected: Ausgewählte Zeile
+themeColorBorder: Rahmen
+themeColorText: Text
+themeColorMuted: Sekundärer Text
+themeColorAccent: Akzent
+themeColorPick: $1 auswählen
+themeRadius: Eckenradius
+themeRadiusValue: $1 px
+themeSave: Design speichern
+themeExport: Exportieren
+themeDelete: Design löschen
+themeDeleteAsk: Dieses Design löschen? Es verschwindet von allen Geräten, mit denen Sie synchronisieren.
+themeDiscardAsk: Ohne Speichern verlassen? Ihre Änderungen an diesem Design gehen verloren.
+themeDiscard: Änderungen verwerfen
+themeKeep: Weiter bearbeiten
+themeTooMany: Für dieses Design ist kein Platz. Aloft speichert bis zu 16 und sie müssen in das passen, was Ihr Browser synchronisiert. Löschen Sie eines, das Sie nicht verwenden.
+themeSaveFailed: Ihr Browser hat das Design gerade nicht gespeichert. Versuchen Sie es in einer Minute noch einmal.
+themeSavedLight: $1 als helles Design gespeichert.
+themeSavedDark: $1 als dunkles Design gespeichert.
+themeAtLimit: Sie haben 16 Designs, mehr speichert Aloft nicht. Löschen Sie eines, um ein weiteres hinzuzufügen oder zu importieren.
+themeImportInvalidField: Diese Design-Datei enthält einen Wert, den Aloft nicht verwenden kann ($1).
+settingsBlur: Seite hinter Aloft weichzeichnen

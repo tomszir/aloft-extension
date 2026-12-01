@@ -29,6 +29,7 @@ Press <kbd>Alt</kbd>+<kbd>Q</kbd>, or <kbd>Ctrl</kbd>+<kbd>T</kbd> if you give i
 - **Act on any result:** <kbd>Ctrl</kbd>+<kbd>K</kbd> (<kbd>⌘</kbd>+<kbd>K</kbd> on a Mac) or a right click opens a menu for the selected result: switch to it, close, move, pin or mute a tab, copy an address, or remove a page from your history.
 - **Stays out of the way:** the page dims behind the bar instead of being replaced, and <kbd>Esc</kbd> puts you back exactly where you were.
 - **Looks like your browser, or like you want:** light and dark follow the browser, with built-in themes, or make your own (colors, corners, font and density) and share it as a file. Back up all your settings, themes and keywords to a file, and restore them on another computer.
+- **In your language:** English, Chinese (Simplified), French, German, Italian, Japanese, Korean, Latvian, Portuguese (Brazil) and Spanish, picked from your browser's language. Better wording is welcome: see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
 
 <table>
     <tr>

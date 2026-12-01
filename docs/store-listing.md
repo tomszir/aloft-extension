@@ -36,7 +36,7 @@ The text and answers for the Web Store developer dashboard, kept here so they ch
 
 **Category:** Productivity → Tools
 
-**Language:** English
+**Language:** English. The name and short description are also translated into every language in `src/locales/`; the long description above is English only, so the dashboard shows it for every language.
 
 ### Graphics
 

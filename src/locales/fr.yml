@@ -1,0 +1,271 @@
+extName: "Aloft – Barre de commandes : onglets, historique"
+extShortName: Aloft
+extDescription: Une barre de commandes flottante pour vos onglets, votre historique et vos favoris.
+commandOpen: Ouvrir Aloft
+commandOpenSecond: Ouvrir Aloft (second raccourci, comme Ctrl+T)
+paletteLabel: Aloft
+palettePlaceholder: Rechercher ou saisir une adresse
+placeholderActions: Rechercher des actions
+actionsNone: Aucune action correspondante
+placeholderTabs: Rechercher dans les onglets ouverts
+placeholderBookmarks: Rechercher dans les favoris
+placeholderHistory: Rechercher dans l'historique
+scopeNone: Aucun résultat
+resultsLabel: Résultats
+hintActions: Actions
+hintKeywords: Mots-clés
+hintClose: Fermer
+hintBack: Retour
+hintOptions: Options
+hintWhatsNew: Nouveautés $1
+openNewTab: Nouvel onglet
+openHere: Ici
+sectionOpenTabs: Onglets ouverts
+sectionHistory: Historique
+sectionBookmarks: Favoris
+sectionRecentlyClosed: Récemment fermés
+sectionKeywords: Mots-clés
+sectionScopes: Rechercher uniquement dans
+searchTheWeb: Rechercher sur le Web
+goToAddress: Accéder à l'adresse
+actionSearch: Rechercher
+actionAsk: Demander
+actionChoose: Choisir
+keywordSearch: Rechercher sur $1
+keywordAsk: Demander à $1
+keywordOpen: Ouvrir $1
+keywordOfferHint: Espace ou Tab pour saisir ici
+actionOpen: Ouvrir
+actionSwitch: Aller à l'onglet
+actionRestore: Restaurer
+onboardingTitle: Aloft est prêt
+onboardingShortcut: Appuyez sur $1 sur n'importe quelle page pour ouvrir Aloft.
+onboardingNoShortcut: Aucun raccourci n'est défini pour Aloft. Choisissez-en un pour l'ouvrir depuis n'importe quelle page.
+onboardingChangeShortcut: Modifier le raccourci
+onboardingCtrlTTitle: Ouvrir avec $1
+onboardingCtrlTMoved: Aloft ne prend plus la place des nouveaux onglets, ce qui affichait un onglet vide un instant à chaque fois. Ctrl+T n'ouvre désormais Aloft que si vous l'attribuez à Aloft, en deux étapes ci-dessous. En attendant, le raccourci d'Aloft l'ouvre toujours.
+ctrlTBody: $1 peut ouvrir Aloft par-dessus la page affichée plutôt qu'un onglet vide. Les navigateurs vous laissent seulement le définir vous-même, en deux étapes.
+ctrlTStepOpen: Ouvrez les raccourcis des extensions de votre navigateur.
+ctrlTStepSet: Trouvez « $1 » sous Aloft, puis appuyez sur $2 dans son champ.
+ctrlTButton: Ouvrir les raccourcis
+ctrlTNote: $1 fonctionne toujours. Pour un onglet vide, tapez > nouvel onglet dans Aloft.
+ctrlTNoteNoShortcut: Pour un onglet vide, tapez > nouvel onglet dans Aloft.
+ctrlTDone: C'est fait. $1 ouvre Aloft par-dessus la page affichée. Pour un onglet vide, tapez > nouvel onglet dans Aloft.
+pinnedLabel: Épinglés
+pinnedHint: 1–9 pour ouvrir
+pinnedMenuLabel: Options pour $1
+pinnedAsleepTitle: $1 (en veille)
+menuOpen: Ouvrir
+menuMoveLeft: Déplacer à gauche
+menuMoveRight: Déplacer à droite
+menuUnpin: Désépingler
+menuOpenNewTab: Ouvrir dans un nouvel onglet
+menuOpenHere: Ouvrir dans cet onglet
+menuCopyAddress: Copier l'adresse
+menuRemoveFromHistory: Supprimer de l'historique
+sectionActions: Actions
+actionRun: Exécuter
+actionClose: Fermer
+resultOtherWindow: Autre fenêtre
+actionPin: Épingler l'onglet
+actionUnpin: Désépingler l'onglet
+actionDuplicate: Dupliquer l'onglet
+actionNewTab: Nouvel onglet
+actionNewWindow: Nouvelle fenêtre
+actionMoveToNewWindow: Déplacer l'onglet vers une nouvelle fenêtre
+actionMoveToOtherWindow: Déplacer l'onglet vers une autre fenêtre
+actionMoveToWindow:
+  1: Déplacer l'onglet vers la fenêtre avec $1 (1 onglet)
+  n: Déplacer l'onglet vers la fenêtre avec $1 ($2 onglets)
+actionCloseTab: Fermer l'onglet
+actionCloseOtherTabs: Fermer les autres onglets
+actionCloseDuplicateTabs: Fermer les onglets en double
+actionReload: Actualiser
+actionBookmark: Ajouter cette page aux favoris
+actionRemoveBookmark: Supprimer le favori
+actionMute: Couper le son de l'onglet
+actionUnmute: Réactiver le son de l'onglet
+actionReopenClosedTab: Rouvrir l'onglet fermé
+actionOpenSettings: Paramètres d'Aloft
+actionHistory: Historique
+actionDownloads: Téléchargements
+actionBookmarks: Favoris
+actionPasswords: Mots de passe
+actionExtensions: Extensions
+actionExtensionShortcuts: Raccourcis des extensions
+actionBrowserSettings: Paramètres du navigateur
+actionClearBrowsingData: Effacer les données de navigation
+settingsTitle: Paramètres
+settingsShortcut: Raccourci clavier
+settingsSectionsLabel: Sections des paramètres
+settingsUpdated: Aloft a été mis à jour en version $1.
+settingsSeeWhatsNew: Voir les nouveautés
+settingsPrivacy: Confidentialité
+settingsPrivacyLocal: Rien ne quitte votre navigateur
+settingsPrivacyLocalNote: Aloft n'envoie aucune requête réseau et n'utilise ni statistiques ni suivi. Une recherche n'est envoyée à votre moteur de recherche par défaut, ou au site d'un mot-clé, que lorsque vous la choisissez.
+settingsPrivacyRead: Lus sur cet appareil, seulement quand Aloft est ouvert
+settingsPrivacyReadNote: Vos onglets ouverts, votre historique, vos favoris et vos onglets récemment fermés, pour afficher les résultats. Les sites Web ne peuvent pas lire Aloft ni ce qu'il affiche.
+settingsPrivacySync: Les paramètres se synchronisent avec votre navigateur
+settingsPrivacySyncNote: Vos paramètres, thèmes et mots-clés suivent votre profil de navigateur si vous avez activé la synchronisation. Ils ne contiennent aucune donnée de navigation.
+settingsPrivacyPolicy: Règles de confidentialité
+settingsPermissions: Autorisations et pourquoi Aloft en a besoin
+settingsFooterVersion: Aloft $1
+settingsFooterSource: Code source sur GitHub
+settingsFooterMadeBy: Créé par
+settingsWhatsNew: Nouveautés
+settingsVersion: Vous avez la version $1.
+settingsEarlierVersions: Versions précédentes
+settingsWhatsNewInAloft: Signaler les mises à jour dans Aloft
+settingsWhatsNewInAloftNote: Après une mise à jour, un lien vers les nouveautés s'affiche une fois en bas d'Aloft.
+settingsReleaseNew: Nouveau
+settingsPreview: Aperçu
+settingsPreviewScheme: Aperçu en
+settingsPreviewEditing: Aperçu de $1, pas encore enregistré
+settingsPreviewEditingUnnamed: Aperçu d'un thème pas encore enregistré
+settingsPreviewNote: Vos vrais onglets. Rien ne s'ouvre d'ici.
+settingsOpening: Ouverture d'Aloft
+settingsResults: Résultats
+settingsEnterOpensIn: Entrée ouvre un résultat dans
+settingsEnterNewTab: Un nouvel onglet
+settingsEnterCurrentTab: L'onglet actuel
+settingsEnterNote: Shift+Enter l'ouvre dans l'autre.
+settingsSwitchToOpenTabs: Aller à une page déjà ouverte au lieu de l'ouvrir à nouveau
+settingsSources: Afficher les résultats de
+settingsLearnFromPicks: Apprendre de vos choix
+settingsLearnFromPicksNote: Une page que vous choisissez plusieurs fois pour le même texte passe en tête, pour qu'Entrée l'ouvre. Ce qu'Aloft apprend reste sur cet appareil et s'estompe au bout de quelques semaines.
+settingsForgetPicks: Oublier ce qu'Aloft a appris
+settingsForgetPicksNote: Efface toutes les pages qu'Aloft a apprises sur cet appareil.
+settingsForgetPicksButton: Oublier
+settingsPicksForgotten: Oublié.
+settingsBackup: Sauvegarde
+backupExport: Sauvegarder vos paramètres
+backupExportNote: Vos paramètres, thèmes et mots-clés, enregistrés dans un fichier. Il ne contient rien de ce qu'Aloft a appris de vos choix, ni aucune donnée de navigation.
+backupExportButton: Exporter
+backupImport: Restaurer une sauvegarde
+backupImportNote: Vous voyez ce qui change avant que quoi que ce soit ne soit enregistré. Les thèmes et mots-clés de la sauvegarde s'ajoutent aux vôtres.
+backupImportButton: Importer
+backupAsk: Restaurer cette sauvegarde ?
+backupReplacesSettings: Vos paramètres sont remplacés par ceux de la sauvegarde.
+backupThemesAdded:
+  1: Ajoute 1 thème.
+  n: Ajoute $1 thèmes.
+backupThemesSkipped:
+  1: 1 thème ne tient pas dans ce que votre navigateur synchronise et est ignoré.
+  n: $1 thèmes ne tiennent pas dans ce que votre navigateur synchronise et sont ignorés.
+backupBuiltIns: Les mots-clés intégrés sont définis comme dans la sauvegarde.
+backupKeywordsAdded:
+  1: Ajoute 1 mot-clé.
+  n: Ajoute $1 mots-clés.
+backupKeywordsSkipped:
+  1: 1 mot-clé ne tient pas dans ce que votre navigateur synchronise et est ignoré.
+  n: $1 mots-clés ne tiennent pas dans ce que votre navigateur synchronise et sont ignorés.
+backupKeywordsSwitchedOff:
+  1: 1 mot-clé entre en conflit avec un autre, il est donc désactivé sous un nouveau mot-clé.
+  n: $1 mots-clés entrent en conflit avec d'autres, ils sont donc désactivés sous de nouveaux mots-clés.
+backupNewer: Cette sauvegarde provient d'une version plus récente d'Aloft, une partie risque donc de ne pas être reprise.
+backupNothing: Cette sauvegarde correspond à ce que vous avez déjà, il n'y a donc rien à restaurer.
+backupRestore: Restaurer
+backupCancel: Annuler
+backupClose: Fermer
+backupRestored: Restauré à partir de la sauvegarde.
+backupTooLarge: Ce fichier est trop volumineux pour être une sauvegarde d'Aloft.
+backupNotBackup: Ce fichier n'est pas une sauvegarde d'Aloft. Les sauvegardes sont des fichiers JSON exportés depuis les paramètres d'Aloft.
+backupFailed: Votre navigateur n'a pas enregistré toute la sauvegarde. Réessayez dans une minute.
+settingsShowPinned: Afficher les onglets épinglés au-dessus des résultats
+settingsKeywords: Mots-clés
+settingsKeywordsNote: Tapez un mot-clé, puis Espace ou Tab, pour rechercher sur un site ou interroger une IA depuis Aloft. Tapez @ dans Aloft pour tous les voir ; commencer par @ fonctionne toujours. Ce que vous tapez fait partie de l'adresse du site, et est donc enregistré dans votre historique.
+keywordEdit: Modifier $1
+keywordYours: Les vôtres
+keywordName: Nom
+keywordKeyword: Mot-clé
+keywordAddress: Adresse, avec %s à la place de la recherche
+keywordSave: Enregistrer
+keywordCancel: Annuler
+keywordDelete: Supprimer
+keywordAdd: Ajouter un mot-clé
+keywordReset: Réinitialiser les mots-clés intégrés
+keywordResetConfirm: Rétablir les mots-clés intégrés d'origine ? Les vôtres sont conservés.
+keywordResetYes: Réinitialiser
+keywordErrorName: Donnez-lui un nom.
+keywordErrorKeyword: Utilisez des lettres, chiffres, points, tirets ou traits de soulignement, sans espaces.
+keywordErrorTaken: Un autre mot-clé utilise déjà celui-ci.
+keywordErrorUrl: Utilisez une adresse http ou https avec %s à la place de la recherche.
+keywordErrorFull: C'est plus que ce que votre navigateur peut synchroniser. Supprimez d'abord un mot-clé ou raccourcissez une adresse.
+settingsAppearance: Apparence
+settingsColorScheme: Jeu de couleurs
+settingsSchemeSystem: Comme le système
+settingsSchemeLight: Clair
+settingsSchemeDark: Sombre
+settingsLightTheme: Thème clair
+settingsDarkTheme: Thème sombre
+settingsPosition: Position
+settingsPositionUpperThird: Tiers supérieur
+settingsPositionCenter: Centre
+settingsFont: Police
+settingsFontNote: Seulement les polices déjà installées sur cet ordinateur ; Aloft ne télécharge rien.
+settingsFontSystem: Système
+settingsFontSans: Sans serif
+settingsFontSerif: Serif
+settingsFontRounded: Arrondie
+settingsFontMono: Mono
+settingsFontCustom: Autre
+settingsFontName: Nom de la police
+settingsFontNameInvalid: Les noms de police ne peuvent contenir que des lettres, chiffres, espaces, points, tirets et traits de soulignement.
+settingsDensity: Densité
+settingsDensityCompact: Compacte
+settingsDensityDefault: Par défaut
+settingsDensityComfortable: Confortable
+themeNew: Nouveau thème
+themeEditShort: Modifier
+themeEditNamed: Modifier $1
+themeImport: Importer un thème
+themeImportTooLarge: Ce fichier est trop volumineux pour être un thème (8 KB au maximum).
+themeImportNotJson: Ce fichier n'est pas un thème. Les thèmes sont des fichiers JSON exportés depuis Aloft.
+themeImportInvalid: Il manque quelque chose dans ce fichier de thème, ou il contient une valeur qu'Aloft ne peut pas utiliser.
+themeCopyName: $1 copie
+themeEditTitle: Modifier le thème
+themeNewTitle: Nouveau thème
+themeBack: Retour
+themeForLight: Un thème clair
+themeForDark: Un thème sombre
+themeGroupSurfaces: Surfaces
+themeGroupText: Texte
+themeGroupAccent: Accent
+themeGroupCorners: Coins
+themeColorPanelNote: Derrière tout le reste dans Aloft
+themeColorSelectedNote: La ligne en surbrillance et les vignettes sous la souris
+themeColorBorderNote: Bords et séparateurs
+themeColorTextNote: Les titres et ce que vous tapez
+themeColorMutedNote: Adresses, indications et libellés
+themeColorAccentNote: Puces, contours de focus et marqueur de sélection
+themeContrastOk: $1:1
+themeContrastLow: $1:1, difficile à lire
+themeContrastHint: Contraste sur l'arrière-plan, la ligne sélectionnée et la page des paramètres ; un petit texte a besoin de 4,5:1 pour être facile à lire.
+themeRadiusSquare: Carré
+themeRadiusSoft: Doux
+themeRadiusRound: Arrondi
+themeRadiusRounder: Plus arrondi
+themeName: Nom
+themeColorPanel: Arrière-plan
+themeColorSelected: Ligne sélectionnée
+themeColorBorder: Bordure
+themeColorText: Texte
+themeColorMuted: Texte secondaire
+themeColorAccent: Accent
+themeColorPick: "Choisir la couleur : $1"
+themeRadius: Arrondi des coins
+themeRadiusValue: $1 px
+themeSave: Enregistrer le thème
+themeExport: Exporter
+themeDelete: Supprimer le thème
+themeDeleteAsk: Supprimer ce thème ? Il disparaît de tous les appareils que vous synchronisez.
+themeDiscardAsk: Quitter sans enregistrer ? Vos modifications de ce thème seront perdues.
+themeDiscard: Annuler les modifications
+themeKeep: Continuer
+themeTooMany: Il n'y a pas de place pour ce thème. Aloft en conserve jusqu'à 16, et ils doivent tenir dans ce que votre navigateur synchronise. Supprimez-en un que vous n'utilisez pas.
+themeSaveFailed: Votre navigateur n'a pas enregistré le thème. Réessayez dans une minute.
+themeSavedLight: $1 enregistré comme thème clair.
+themeSavedDark: $1 enregistré comme thème sombre.
+themeAtLimit: Vous avez 16 thèmes, le maximum pour Aloft. Supprimez-en un pour en ajouter ou en importer un autre.
+themeImportInvalidField: Ce fichier de thème contient une valeur qu'Aloft ne peut pas utiliser ($1).
+settingsBlur: Flouter la page derrière Aloft
