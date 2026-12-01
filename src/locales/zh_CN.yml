@@ -1,0 +1,265 @@
+extName: Aloft – 标签页和历史记录命令栏
+extShortName: Aloft
+extDescription: 一个浮动命令栏，用于快速查找标签页、历史记录和书签。
+commandOpen: 打开 Aloft
+commandOpenSecond: 打开 Aloft（第二个快捷键，例如 Ctrl+T）
+paletteLabel: Aloft
+palettePlaceholder: 搜索或输入网址
+placeholderActions: 搜索操作
+actionsNone: 没有匹配的操作
+placeholderTabs: 搜索已打开的标签页
+placeholderBookmarks: 搜索书签
+placeholderHistory: 搜索历史记录
+scopeNone: 未找到任何内容
+resultsLabel: 结果
+hintActions: 操作
+hintKeywords: 关键字
+hintClose: 关闭
+hintBack: 返回
+hintOptions: 选项
+hintWhatsNew: $1 新功能
+openNewTab: 新标签页
+openHere: 当前
+sectionOpenTabs: 已打开的标签页
+sectionHistory: 历史记录
+sectionBookmarks: 书签
+sectionRecentlyClosed: 最近关闭
+sectionKeywords: 关键字
+sectionScopes: 仅搜索
+searchTheWeb: 搜索网页
+goToAddress: 转到网址
+actionSearch: 搜索
+actionAsk: 提问
+actionChoose: 选择
+keywordSearch: 搜索 $1
+keywordAsk: 向 $1 提问
+keywordOpen: 打开 $1
+keywordOfferHint: 按 Space 或 Tab 在此输入
+actionOpen: 打开
+actionSwitch: 切换到标签页
+actionRestore: 恢复
+onboardingTitle: Aloft 已准备就绪
+onboardingShortcut: 在任意网页上按 $1 即可打开 Aloft。
+onboardingNoShortcut: Aloft 尚未设置快捷键。请设置一个，以便在任意网页上打开它。
+onboardingChangeShortcut: 更改快捷键
+onboardingCtrlTTitle: 使用 $1 打开
+onboardingCtrlTMoved: Aloft 不再接管新标签页，因为那样每次都会短暂显示一个空白标签页。现在只有在你把 Ctrl+T 分配给 Aloft 后，它才会打开 Aloft，只需完成下面两个步骤。在此之前，仍可使用 Aloft 自己的快捷键打开它。
+ctrlTBody: $1 可以在当前网页上打开 Aloft，而不是打开空白标签页。浏览器只允许你自行设置，共两个步骤。
+ctrlTStepOpen: 打开浏览器的扩展程序快捷键设置。
+ctrlTStepSet: 在 Aloft 下找到“$1”，然后在它的输入框中按 $2。
+ctrlTButton: 打开快捷键设置
+ctrlTNote: $1 也仍然有效。如需空白标签页，请在 Aloft 中输入 > 新标签页。
+ctrlTNoteNoShortcut: 如需空白标签页，请在 Aloft 中输入 > 新标签页。
+ctrlTDone: 完成。$1 会在当前网页上打开 Aloft。如需空白标签页，请在 Aloft 中输入 > 新标签页。
+pinnedLabel: 已固定
+pinnedHint: 按 1–9 打开
+pinnedMenuLabel: $1 的选项
+pinnedAsleepTitle: $1（已休眠）
+menuOpen: 打开
+menuMoveLeft: 左移
+menuMoveRight: 右移
+menuUnpin: 取消固定
+menuOpenNewTab: 在新标签页中打开
+menuOpenHere: 在当前标签页中打开
+menuCopyAddress: 复制网址
+menuRemoveFromHistory: 从历史记录中移除
+sectionActions: 操作
+actionRun: 运行
+actionClose: 关闭
+resultOtherWindow: 其他窗口
+actionPin: 固定标签页
+actionUnpin: 取消固定标签页
+actionDuplicate: 复制标签页
+actionNewTab: 新标签页
+actionNewWindow: 新窗口
+actionMoveToNewWindow: 将标签页移至新窗口
+actionMoveToOtherWindow: 将标签页移至其他窗口
+actionMoveToWindow:
+  n: 将标签页移至包含 $1 的窗口（$2 个标签页）
+actionCloseTab: 关闭标签页
+actionCloseOtherTabs: 关闭其他标签页
+actionCloseDuplicateTabs: 关闭重复的标签页
+actionReload: 重新加载
+actionBookmark: 为此网页添加书签
+actionRemoveBookmark: 移除书签
+actionMute: 将标签页静音
+actionUnmute: 取消标签页静音
+actionReopenClosedTab: 重新打开关闭的标签页
+actionOpenSettings: Aloft 设置
+actionHistory: 历史记录
+actionDownloads: 下载内容
+actionBookmarks: 书签
+actionPasswords: 密码
+actionExtensions: 扩展程序
+actionExtensionShortcuts: 扩展程序快捷键
+actionBrowserSettings: 浏览器设置
+actionClearBrowsingData: 清除浏览数据
+settingsTitle: 设置
+settingsShortcut: 键盘快捷键
+settingsSectionsLabel: 设置分区
+settingsUpdated: Aloft 已更新到 $1。
+settingsSeeWhatsNew: 查看新功能
+settingsPrivacy: 隐私
+settingsPrivacyLocal: 任何数据都不会离开你的浏览器
+settingsPrivacyLocalNote: Aloft 不发送任何网络请求，也没有任何分析或跟踪。只有在你选择时，搜索内容才会发送到你的默认搜索引擎或关键字对应的网站。
+settingsPrivacyRead: 仅在 Aloft 打开时在此设备上读取
+settingsPrivacyReadNote: 读取你已打开的标签页、历史记录、书签和最近关闭的标签页，以显示结果。网站无法读取 Aloft 或其中显示的任何内容。
+settingsPrivacySync: 设置随浏览器同步
+settingsPrivacySyncNote: 如果你已开启同步，你的设置、主题和关键字会随浏览器个人资料同步。其中不含任何浏览数据。
+settingsPrivacyPolicy: 隐私权政策
+settingsPermissions: 权限及 Aloft 需要它们的原因
+settingsFooterVersion: Aloft $1
+settingsFooterSource: GitHub 上的源代码
+settingsFooterMadeBy: 作者
+settingsWhatsNew: 新功能
+settingsVersion: 你使用的是 $1 版。
+settingsEarlierVersions: 早期版本
+settingsWhatsNewInAloft: 在 Aloft 中提示更新
+settingsWhatsNewInAloftNote: 更新后，Aloft 底部会显示一次新功能链接。
+settingsReleaseNew: 新
+settingsPreview: 预览
+settingsPreviewScheme: 预览模式
+settingsPreviewEditing: 正在预览 $1，尚未保存
+settingsPreviewEditingUnnamed: 正在预览尚未保存的主题
+settingsPreviewNote: 你的真实标签页，不会从这里打开。
+settingsOpening: 打开 Aloft
+settingsResults: 结果
+settingsEnterOpensIn: 按 Enter 时结果的打开位置
+settingsEnterNewTab: 新标签页
+settingsEnterCurrentTab: 当前标签页
+settingsEnterNote: 按 Shift+Enter 则在另一处打开。
+settingsSwitchToOpenTabs: 如果网页已打开，切换到该网页，而不是再次打开
+settingsSources: 显示以下来源的结果
+settingsLearnFromPicks: 根据你的选择进行学习
+settingsLearnFromPicksNote: 对于同一段文字，你多次选择的网页会移到最前面，按 Enter 即可打开。Aloft 学到的内容只保存在此设备上，并会在几周后逐渐淡化。
+settingsForgetPicks: 清除 Aloft 学到的内容
+settingsForgetPicksNote: 清除 Aloft 在此设备上学到的所有网页。
+settingsForgetPicksButton: 清除
+settingsPicksForgotten: 已清除。
+settingsBackup: 备份
+backupExport: 备份你的设置
+backupExportNote: 将你的设置、主题和关键字保存为文件。其中不含 Aloft 从你的选择中学到的内容，也不含任何浏览数据。
+backupExportButton: 导出
+backupImport: 从备份恢复
+backupImportNote: 在保存之前，你可以先查看会有哪些更改。备份中的主题和关键字会添加到你现有的内容中。
+backupImportButton: 导入
+backupAsk: 要恢复此备份吗？
+backupReplacesSettings: 你的设置将替换为备份中的设置。
+backupThemesAdded:
+  n: 添加 $1 个主题。
+backupThemesSkipped:
+  n: $1 个主题超出了浏览器的同步容量，将被略过。
+backupBuiltIns: 内置关键字将按备份中的设置。
+backupKeywordsAdded:
+  n: 添加 $1 个关键字。
+backupKeywordsSkipped:
+  n: $1 个关键字超出了浏览器的同步容量，将被略过。
+backupKeywordsSwitchedOff:
+  n: $1 个关键字与其他关键字冲突，因此会改用新的关键字并处于关闭状态。
+backupNewer: 此备份来自较新版本的 Aloft，部分内容可能无法沿用。
+backupNothing: 此备份与你现有的内容相同，没有需要恢复的内容。
+backupRestore: 恢复
+backupCancel: 取消
+backupClose: 关闭
+backupRestored: 已从备份恢复。
+backupTooLarge: 该文件太大，不可能是 Aloft 备份。
+backupNotBackup: 该文件不是 Aloft 备份。备份是从 Aloft 设置中导出的 JSON 文件。
+backupFailed: 浏览器刚才未能保存全部备份内容。请过一分钟再试。
+settingsShowPinned: 在结果上方显示固定的标签页
+settingsKeywords: 关键字
+settingsKeywordsNote: 输入关键字后按 Space 或 Tab，即可在 Aloft 中搜索网站或向 AI 提问。在 Aloft 中输入 @ 可查看所有关键字；以 @ 开头始终有效。你输入的内容会成为网站地址的一部分，因此会保存在历史记录中。
+keywordEdit: 修改 $1
+keywordYours: 你的关键字
+keywordName: 名称
+keywordKeyword: 关键字
+keywordAddress: 网址（用 %s 表示搜索内容的位置）
+keywordSave: 保存
+keywordCancel: 取消
+keywordDelete: 删除
+keywordAdd: 添加关键字
+keywordReset: 重置内置关键字
+keywordResetConfirm: 要将内置关键字恢复为默认设置吗？你自己的关键字会保留。
+keywordResetYes: 重置
+keywordErrorName: 请输入名称。
+keywordErrorKeyword: 只能使用字母、数字、点、短划线或下划线，不能包含空格。
+keywordErrorTaken: 已有其他关键字使用了这个。
+keywordErrorUrl: 请使用 http 或 https 网址，并用 %s 表示搜索内容的位置。
+keywordErrorFull: 这超出了浏览器的同步容量。请先移除一个关键字或缩短网址。
+settingsAppearance: 外观
+settingsColorScheme: 颜色模式
+settingsSchemeSystem: 跟随系统
+settingsSchemeLight: 浅色
+settingsSchemeDark: 深色
+settingsLightTheme: 浅色主题
+settingsDarkTheme: 深色主题
+settingsPosition: 位置
+settingsPositionUpperThird: 偏上
+settingsPositionCenter: 居中
+settingsFont: 字体
+settingsFontNote: 仅使用此电脑上已有的字体；Aloft 不会下载任何内容。
+settingsFontSystem: 系统
+settingsFontSans: 无衬线
+settingsFontSerif: 衬线
+settingsFontRounded: 圆体
+settingsFontMono: 等宽
+settingsFontCustom: 其他
+settingsFontName: 字体名称
+settingsFontNameInvalid: 字体名称只能包含字母、数字、空格、点、短划线和下划线。
+settingsDensity: 密度
+settingsDensityCompact: 紧凑
+settingsDensityDefault: 默认
+settingsDensityComfortable: 宽松
+themeNew: 新建主题
+themeEditShort: 修改
+themeEditNamed: 修改 $1
+themeImport: 导入主题
+themeImportTooLarge: 该文件太大，不可能是主题（最多 8 KB）。
+themeImportNotJson: 该文件不是主题。主题是从 Aloft 导出的 JSON 文件。
+themeImportInvalid: 该主题文件缺少内容，或包含 Aloft 无法使用的值。
+themeCopyName: $1 副本
+themeEditTitle: 修改主题
+themeNewTitle: 新建主题
+themeBack: 返回
+themeForLight: 浅色主题
+themeForDark: 深色主题
+themeGroupSurfaces: 背景
+themeGroupText: 文字
+themeGroupAccent: 强调色
+themeGroupCorners: 圆角
+themeColorPanelNote: Aloft 中所有内容的底色
+themeColorSelectedNote: 突出显示的行，以及鼠标悬停的图块
+themeColorBorderNote: 边框和分隔线
+themeColorTextNote: 标题和你输入的文字
+themeColorMutedNote: 网址、提示和标签
+themeColorAccentNote: 标记、焦点框和选中标记
+themeContrastOk: $1:1
+themeContrastLow: $1:1，难以阅读
+themeContrastHint: 与背景、选中行和设置页面的对比度；小字需要 4.5:1 才易于阅读。
+themeRadiusSquare: 直角
+themeRadiusSoft: 微圆
+themeRadiusRound: 圆
+themeRadiusRounder: 更圆
+themeName: 名称
+themeColorPanel: 背景
+themeColorSelected: 选中行
+themeColorBorder: 边框
+themeColorText: 文字
+themeColorMuted: 次要文字
+themeColorAccent: 强调色
+themeColorPick: 选择$1
+themeRadius: 圆角半径
+themeRadiusValue: $1 px
+themeSave: 保存主题
+themeExport: 导出
+themeDelete: 删除主题
+themeDeleteAsk: 要删除此主题吗？它会从你同步的所有设备上删除。
+themeDiscardAsk: 要不保存就离开吗？你对此主题所做的更改将会丢失。
+themeDiscard: 舍弃更改
+themeKeep: 继续修改
+themeTooMany: 没有空间容纳此主题。Aloft 最多保留 16 个主题，且必须在浏览器的同步容量之内。请删除一个不用的主题。
+themeSaveFailed: 浏览器刚才未能保存主题。请过一分钟再试。
+themeSavedLight: 已将 $1 保存为浅色主题。
+themeSavedDark: 已将 $1 保存为深色主题。
+themeAtLimit: 你已有 16 个主题，这是 Aloft 保留的上限。请删除一个，再添加或导入其他主题。
+themeImportInvalidField: 该主题文件包含 Aloft 无法使用的值（$1）。
+settingsBlur: 模糊 Aloft 后面的网页

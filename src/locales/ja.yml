@@ -1,0 +1,265 @@
+extName: Aloft – タブと履歴のコマンドバー
+extShortName: Aloft
+extDescription: タブ、履歴、ブックマークをすばやく呼び出せるフローティング コマンドバーです。
+commandOpen: Aloft を開く
+commandOpenSecond: Aloft を開く（Ctrl+T などの 2 つ目のショートカット）
+paletteLabel: Aloft
+palettePlaceholder: 検索またはアドレスを入力
+placeholderActions: 操作を検索
+actionsNone: 一致する操作はありません
+placeholderTabs: 開いているタブを検索
+placeholderBookmarks: ブックマークを検索
+placeholderHistory: 履歴を検索
+scopeNone: 見つかりませんでした
+resultsLabel: 結果
+hintActions: 操作
+hintKeywords: キーワード
+hintClose: 閉じる
+hintBack: 戻る
+hintOptions: オプション
+hintWhatsNew: $1 の新機能
+openNewTab: 新しいタブ
+openHere: このタブ
+sectionOpenTabs: 開いているタブ
+sectionHistory: 履歴
+sectionBookmarks: ブックマーク
+sectionRecentlyClosed: 最近閉じたタブ
+sectionKeywords: キーワード
+sectionScopes: 絞り込み検索
+searchTheWeb: ウェブを検索
+goToAddress: アドレスに移動
+actionSearch: 検索
+actionAsk: 質問
+actionChoose: 選択
+keywordSearch: $1 で検索
+keywordAsk: $1 に質問
+keywordOpen: $1 を開く
+keywordOfferHint: Space か Tab でここに入力
+actionOpen: 開く
+actionSwitch: タブに切り替え
+actionRestore: 復元
+onboardingTitle: Aloft の準備ができました
+onboardingShortcut: どのページでも $1 を押すと Aloft が開きます。
+onboardingNoShortcut: Aloft にショートカットが設定されていません。どのページからでも開けるように、ショートカットを設定してください。
+onboardingChangeShortcut: ショートカットを変更
+onboardingCtrlTTitle: $1 で開く
+onboardingCtrlTMoved: Aloft は新しいタブを置き換えなくなりました。置き換えると、毎回一瞬だけ空白のタブが表示されていたためです。今後 Ctrl+T で Aloft を開くには、下の 2 つの手順で Ctrl+T を Aloft に割り当ててください。それまでは Aloft 独自のショートカットで開けます。
+ctrlTBody: $1 で、空のタブの代わりに今のページの上に Aloft を開けます。この設定はブラウザで自分で行う必要があり、手順は 2 つです。
+ctrlTStepOpen: ブラウザの拡張機能のショートカット設定を開きます。
+ctrlTStepSet: Aloft の下にある「$1」を見つけ、その欄で $2 を押します。
+ctrlTButton: ショートカット設定を開く
+ctrlTNote: $1 も引き続き使えます。空のタブを開くには、Aloft で > 新しいタブ と入力します。
+ctrlTNoteNoShortcut: 空のタブを開くには、Aloft で > 新しいタブ と入力します。
+ctrlTDone: 完了しました。$1 で今のページの上に Aloft が開きます。空のタブを開くには、Aloft で > 新しいタブ と入力します。
+pinnedLabel: 固定
+pinnedHint: 1–9 で開く
+pinnedMenuLabel: $1 のオプション
+pinnedAsleepTitle: $1（スリープ中）
+menuOpen: 開く
+menuMoveLeft: 左に移動
+menuMoveRight: 右に移動
+menuUnpin: 固定を解除
+menuOpenNewTab: 新しいタブで開く
+menuOpenHere: このタブで開く
+menuCopyAddress: アドレスをコピー
+menuRemoveFromHistory: 履歴から削除
+sectionActions: 操作
+actionRun: 実行
+actionClose: 閉じる
+resultOtherWindow: 別のウィンドウ
+actionPin: タブを固定
+actionUnpin: タブの固定を解除
+actionDuplicate: タブを複製
+actionNewTab: 新しいタブ
+actionNewWindow: 新しいウィンドウ
+actionMoveToNewWindow: タブを新しいウィンドウに移動
+actionMoveToOtherWindow: タブを別のウィンドウに移動
+actionMoveToWindow:
+  n: タブを $1 のウィンドウに移動（タブ $2 個）
+actionCloseTab: タブを閉じる
+actionCloseOtherTabs: 他のタブを閉じる
+actionCloseDuplicateTabs: 重複したタブを閉じる
+actionReload: 再読み込み
+actionBookmark: このページをブックマーク
+actionRemoveBookmark: ブックマークを削除
+actionMute: タブをミュート
+actionUnmute: タブのミュートを解除
+actionReopenClosedTab: 閉じたタブを開き直す
+actionOpenSettings: Aloft の設定
+actionHistory: 履歴
+actionDownloads: ダウンロード
+actionBookmarks: ブックマーク
+actionPasswords: パスワード
+actionExtensions: 拡張機能
+actionExtensionShortcuts: 拡張機能のショートカット
+actionBrowserSettings: ブラウザの設定
+actionClearBrowsingData: 閲覧履歴データを削除
+settingsTitle: 設定
+settingsShortcut: キーボード ショートカット
+settingsSectionsLabel: 設定のセクション
+settingsUpdated: Aloft が $1 に更新されました。
+settingsSeeWhatsNew: 新機能を見る
+settingsPrivacy: プライバシー
+settingsPrivacyLocal: データはブラウザの外に送信されません
+settingsPrivacyLocalNote: Aloft はネットワーク リクエストを行わず、分析やトラッキングもしません。検索は、選んだときにだけ既定の検索エンジンやキーワードのサイトに送られます。
+settingsPrivacyRead: Aloft を開いている間だけ、このデバイス上で読み取ります
+settingsPrivacyReadNote: 結果を表示するために、開いているタブ、履歴、ブックマーク、最近閉じたタブを読み取ります。ウェブサイトは Aloft やその表示内容を読み取れません。
+settingsPrivacySync: 設定はブラウザと同期されます
+settingsPrivacySyncNote: 同期を有効にしている場合、設定、テーマ、キーワードはブラウザのプロフィールと一緒に同期されます。閲覧データは含まれません。
+settingsPrivacyPolicy: プライバシー ポリシー
+settingsPermissions: 権限と、Aloft に必要な理由
+settingsFooterVersion: Aloft $1
+settingsFooterSource: GitHub のソースコード
+settingsFooterMadeBy: 作成者
+settingsWhatsNew: 新機能
+settingsVersion: バージョン $1 を使用しています。
+settingsEarlierVersions: 以前のバージョン
+settingsWhatsNewInAloft: Aloft で更新をお知らせ
+settingsWhatsNewInAloftNote: 更新後に一度だけ、Aloft の下部に新機能へのリンクが表示されます。
+settingsReleaseNew: 新規
+settingsPreview: プレビュー
+settingsPreviewScheme: プレビューのモード
+settingsPreviewEditing: $1 をプレビュー中（未保存）
+settingsPreviewEditingUnnamed: 未保存のテーマをプレビュー中
+settingsPreviewNote: 実際のタブです。ここからは開きません。
+settingsOpening: Aloft を開くとき
+settingsResults: 結果
+settingsEnterOpensIn: Enter で結果を開く場所
+settingsEnterNewTab: 新しいタブ
+settingsEnterCurrentTab: 現在のタブ
+settingsEnterNote: Shift+Enter でもう一方で開きます。
+settingsSwitchToOpenTabs: すでに開いているページは、もう一度開かずにそのタブに切り替える
+settingsSources: 結果に表示する項目
+settingsLearnFromPicks: 選んだ結果を学習する
+settingsLearnFromPicksNote: 同じ文字列で何度か選んだページは一番上に表示され、Enter で開けるようになります。学習した内容はこのデバイスにだけ保存され、数週間で薄れていきます。
+settingsForgetPicks: Aloft が学習した内容を消去
+settingsForgetPicksNote: このデバイスで Aloft が学習したページをすべて消去します。
+settingsForgetPicksButton: 消去
+settingsPicksForgotten: 消去しました。
+settingsBackup: バックアップ
+backupExport: 設定をバックアップ
+backupExportNote: 設定、テーマ、キーワードをファイルに保存します。Aloft が学習した内容や閲覧データは含まれません。
+backupExportButton: エクスポート
+backupImport: バックアップから復元
+backupImportNote: 保存する前に変更内容を確認できます。バックアップのテーマとキーワードは、今あるものに追加されます。
+backupImportButton: インポート
+backupAsk: このバックアップを復元しますか？
+backupReplacesSettings: 設定がバックアップの内容に置き換えられます。
+backupThemesAdded:
+  n: テーマを $1 件追加します。
+backupThemesSkipped:
+  n: ブラウザで同期できる容量に収まらないため、$1 件のテーマは除外されます。
+backupBuiltIns: 組み込みのキーワードはバックアップのとおりに設定されます。
+backupKeywordsAdded:
+  n: キーワードを $1 件追加します。
+backupKeywordsSkipped:
+  n: ブラウザで同期できる容量に収まらないため、$1 件のキーワードは除外されます。
+backupKeywordsSwitchedOff:
+  n: $1 件のキーワードは他のキーワードと重複するため、新しいキーワードに変えたうえで無効になります。
+backupNewer: このバックアップは新しいバージョンの Aloft で作成されたため、一部が引き継がれない場合があります。
+backupNothing: このバックアップは現在の内容と同じため、復元するものはありません。
+backupRestore: 復元
+backupCancel: キャンセル
+backupClose: 閉じる
+backupRestored: バックアップから復元しました。
+backupTooLarge: ファイルが大きすぎるため、Aloft のバックアップではありません。
+backupNotBackup: このファイルは Aloft のバックアップではありません。バックアップは、Aloft の設定からエクスポートした JSON ファイルです。
+backupFailed: ブラウザがバックアップの一部を保存できませんでした。しばらくしてからもう一度お試しください。
+settingsShowPinned: 結果の上に固定タブを表示する
+settingsKeywords: キーワード
+settingsKeywordsNote: キーワードを入力して Space か Tab を押すと、Aloft からサイトを検索したり AI に質問したりできます。Aloft で @ と入力するとすべて表示されます。@ から始めればいつでも使えます。入力した文字列はサイトのアドレスの一部になるため、履歴に保存されます。
+keywordEdit: $1 を編集
+keywordYours: 自分のキーワード
+keywordName: 名前
+keywordKeyword: キーワード
+keywordAddress: アドレス（検索語の位置に %s）
+keywordSave: 保存
+keywordCancel: キャンセル
+keywordDelete: 削除
+keywordAdd: キーワードを追加
+keywordReset: 組み込みのキーワードをリセット
+keywordResetConfirm: 組み込みのキーワードを初期状態に戻しますか？自分で追加したキーワードはそのまま残ります。
+keywordResetYes: リセット
+keywordErrorName: 名前を入力してください。
+keywordErrorKeyword: 英字、数字、ドット、ハイフン、アンダースコアを使い、スペースは入れないでください。
+keywordErrorTaken: このキーワードはすでに使われています。
+keywordErrorUrl: 検索語の位置に %s を入れた http または https のアドレスを使ってください。
+keywordErrorFull: ブラウザで同期できる容量を超えています。先にキーワードを削除するか、アドレスを短くしてください。
+settingsAppearance: デザイン
+settingsColorScheme: カラーモード
+settingsSchemeSystem: システムに合わせる
+settingsSchemeLight: ライト
+settingsSchemeDark: ダーク
+settingsLightTheme: ライトテーマ
+settingsDarkTheme: ダークテーマ
+settingsPosition: 位置
+settingsPositionUpperThird: 上寄り
+settingsPositionCenter: 中央
+settingsFont: フォント
+settingsFontNote: このパソコンにあるフォントだけを使います。Aloft は何もダウンロードしません。
+settingsFontSystem: システム
+settingsFontSans: ゴシック
+settingsFontSerif: 明朝
+settingsFontRounded: 丸ゴシック
+settingsFontMono: 等幅
+settingsFontCustom: その他
+settingsFontName: フォント名
+settingsFontNameInvalid: フォント名には英字、数字、スペース、ドット、ハイフン、アンダースコアだけを使えます。
+settingsDensity: 表示密度
+settingsDensityCompact: 狭い
+settingsDensityDefault: 標準
+settingsDensityComfortable: 広い
+themeNew: 新しいテーマ
+themeEditShort: 編集
+themeEditNamed: $1 を編集
+themeImport: テーマをインポート
+themeImportTooLarge: ファイルが大きすぎるため、テーマではありません（最大 8 KB）。
+themeImportNotJson: このファイルはテーマではありません。テーマは Aloft からエクスポートした JSON ファイルです。
+themeImportInvalid: このテーマ ファイルには、足りない項目か Aloft で使えない値があります。
+themeCopyName: $1 のコピー
+themeEditTitle: テーマを編集
+themeNewTitle: 新しいテーマ
+themeBack: 戻る
+themeForLight: ライトテーマ
+themeForDark: ダークテーマ
+themeGroupSurfaces: 背景
+themeGroupText: テキスト
+themeGroupAccent: アクセント
+themeGroupCorners: 角
+themeColorPanelNote: Aloft 全体の背景
+themeColorSelectedNote: ハイライトされた行と、マウスを重ねたタイル
+themeColorBorderNote: 枠線と区切り線
+themeColorTextNote: タイトルと入力した文字
+themeColorMutedNote: アドレス、ヒント、ラベル
+themeColorAccentNote: チップ、フォーカスリング、選択マーカー
+themeContrastOk: $1:1
+themeContrastLow: $1:1、読みにくい
+themeContrastHint: 背景、選択した行、設定ページに対するコントラストです。小さい文字を読みやすくするには 4.5:1 が必要です。
+themeRadiusSquare: 四角
+themeRadiusSoft: やや丸い
+themeRadiusRound: 丸い
+themeRadiusRounder: より丸い
+themeName: 名前
+themeColorPanel: 背景
+themeColorSelected: 選択した行
+themeColorBorder: 枠線
+themeColorText: テキスト
+themeColorMuted: 補助テキスト
+themeColorAccent: アクセント
+themeColorPick: $1 を選択
+themeRadius: 角の丸み
+themeRadiusValue: $1 px
+themeSave: テーマを保存
+themeExport: エクスポート
+themeDelete: テーマを削除
+themeDeleteAsk: このテーマを削除しますか？同期しているすべてのデバイスから削除されます。
+themeDiscardAsk: 保存せずに移動しますか？このテーマへの変更は失われます。
+themeDiscard: 変更を破棄
+themeKeep: 編集を続ける
+themeTooMany: このテーマを追加する余裕がありません。Aloft に保存できるテーマは 16 個までで、ブラウザで同期できる容量に収まる必要があります。使っていないテーマを削除してください。
+themeSaveFailed: ブラウザがテーマを保存できませんでした。しばらくしてからもう一度お試しください。
+themeSavedLight: $1 をライトテーマとして保存しました。
+themeSavedDark: $1 をダークテーマとして保存しました。
+themeAtLimit: テーマが上限の 16 個に達しています。別のテーマを追加またはインポートするには、1 つ削除してください。
+themeImportInvalidField: このテーマ ファイルには Aloft で使えない値があります（$1）。
+settingsBlur: Aloft の背後のページをぼかす

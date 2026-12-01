@@ -22,9 +22,12 @@ export const test = base.extend<{
   background: Worker
   /** Set with test.use({ darkSystem: true }) for a browser whose system preference is dark. */
   darkSystem: boolean
+  /** Set with test.use({ lang: 'de' }) for a browser whose interface is in another language. */
+  lang: string | undefined
 }>({
   darkSystem: [false, { option: true }],
-  context: async ({ darkSystem }, use, testInfo) => {
+  lang: [undefined, { option: true }],
+  context: async ({ darkSystem, lang }, use, testInfo) => {
     const profile = await mkdtemp(join(tmpdir(), 'aloft-e2e-'))
     const context = await chromium.launchPersistentContext(profile, {
       // Playwright's default headless build can't load extensions; its full
@@ -37,6 +40,7 @@ export const test = base.extend<{
       ...(darkSystem ? { colorScheme: null } : {}),
       args: [
         ...(darkSystem ? ['--force-dark-mode'] : []),
+        ...(lang ? [`--lang=${lang}`] : []),
         `--disable-extensions-except=${EXTENSION_DIR}`,
         `--load-extension=${EXTENSION_DIR}`,
       ],

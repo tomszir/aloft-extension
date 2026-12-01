@@ -30,4 +30,15 @@ The `commit-msg` git hook and the `pr-title` CI check enforce the format.
 
 See [AGENTS.md](AGENTS.md) for the code conventions (layers, components, styling, tests) and [docs/architecture.md](docs/architecture.md) for how Aloft works.
 
+## Translations
+
+Aloft's strings live in `src/locales/`: `en.yml` is the source, and each other file is a language the browser picks from its own interface language. To fix a translation, edit that file. To add a language, copy `en.yml` to a file named after a [locale Chrome supports](https://developer.chrome.com/docs/extensions/reference/api/i18n#locales), such as `nl.yml`, and translate every string. In both cases:
+
+- Keep every `$1` and `$2`, and `%s`, `@` and `>` as they are.
+- Use the words the browser itself uses in your language for tabs, bookmarks, history and so on.
+- Keep shortcuts like `Ctrl+T` and `Shift+Enter` as written.
+- Strings with `1:` and `n:` forms are counts. Keep both forms, or, if your language's plural doesn't split into one and many, give only an `n:` form worded so nothing has to agree with the number, like "Themes added: $1".
+
+`pnpm test` checks that every file has the same strings and placeholders as English, and `pnpm test:e2e` checks that nothing is cut off in the palette or settings. A new English string needs a translation in every file; if you can't write one, say so in the PR and it'll be filled in before merging.
+
 By contributing, you agree that your work is licensed under the project's [GPL-3.0-only](LICENSE) license.

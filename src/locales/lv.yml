@@ -1,0 +1,265 @@
+extName: Aloft – Komandjosla cilnēm un vēsturei
+extShortName: Aloft
+extDescription: Peldoša komandjosla jūsu cilnēm, vēsturei un grāmatzīmēm.
+commandOpen: Atvērt Aloft
+commandOpenSecond: Atvērt Aloft (otrais īsinājumtaustiņš, piemēram, Ctrl+T)
+paletteLabel: Aloft
+palettePlaceholder: Meklējiet vai ievadiet adresi
+placeholderActions: Meklēt darbības
+actionsNone: Nav atbilstošu darbību
+placeholderTabs: Meklēt atvērtās cilnes
+placeholderBookmarks: Meklēt grāmatzīmes
+placeholderHistory: Meklēt vēsturē
+scopeNone: Nekas netika atrasts
+resultsLabel: Rezultāti
+hintActions: Darbības
+hintKeywords: Atslēgvārdi
+hintClose: Aizvērt
+hintBack: Atpakaļ
+hintOptions: Opcijas
+hintWhatsNew: Jaunumi versijā $1
+openNewTab: Jauna cilne
+openHere: Šeit
+sectionOpenTabs: Atvērtās cilnes
+sectionHistory: Vēsture
+sectionBookmarks: Grāmatzīmes
+sectionRecentlyClosed: Nesen aizvērtās
+sectionKeywords: Atslēgvārdi
+sectionScopes: Meklēt tikai
+searchTheWeb: Meklēt tīmeklī
+goToAddress: Doties uz adresi
+actionSearch: Meklēt
+actionAsk: Jautāt
+actionChoose: Izvēlēties
+keywordSearch: Meklēt vietnē $1
+keywordAsk: Jautāt $1
+keywordOpen: Atvērt $1
+keywordOfferHint: Atstarpe vai Tab, lai rakstītu šeit
+actionOpen: Atvērt
+actionSwitch: Pārslēgties uz cilni
+actionRestore: Atjaunot
+onboardingTitle: Aloft ir gatavs
+onboardingShortcut: Nospiediet $1 jebkurā lapā, lai atvērtu Aloft.
+onboardingNoShortcut: Aloft nav iestatīts īsinājumtaustiņš. Izvēlieties to, lai atvērtu Aloft no jebkuras lapas.
+onboardingChangeShortcut: Mainīt īsinājumtaustiņu
+onboardingCtrlTTitle: Atvērt ar $1
+onboardingCtrlTMoved: Aloft vairs nepārņem jaunās cilnes, kas katru reizi uz brīdi rādīja tukšu cilni. Tagad Ctrl+T atver Aloft tikai tad, kad to piešķirat Aloft, un tam vajag divus tālāk aprakstītos soļus. Līdz tam Aloft joprojām atver tā paša īsinājumtaustiņš.
+ctrlTBody: $1 var atvērt Aloft virs pašreizējās lapas, nevis tukšu cilni. Pārlūki ļauj to iestatīt tikai jums pašiem, divos soļos.
+ctrlTStepOpen: Atveriet pārlūka paplašinājumu īsinājumtaustiņus.
+ctrlTStepSet: Atrodiet „$1” pie Aloft un tā laukā nospiediet $2.
+ctrlTButton: Atvērt īsinājumtaustiņu iestatījumus
+ctrlTNote: $1 arī turpina darboties. Lai atvērtu tukšu cilni, ierakstiet Aloft logā > jauna cilne.
+ctrlTNoteNoShortcut: Lai atvērtu tukšu cilni, ierakstiet Aloft logā > jauna cilne.
+ctrlTDone: Gatavs. $1 atver Aloft virs pašreizējās lapas. Lai atvērtu tukšu cilni, ierakstiet Aloft logā > jauna cilne.
+pinnedLabel: Piespraustās
+pinnedHint: 1–9, lai atvērtu
+pinnedMenuLabel: Opcijas vienumam $1
+pinnedAsleepTitle: $1 (miega režīmā)
+menuOpen: Atvērt
+menuMoveLeft: Pārvietot pa kreisi
+menuMoveRight: Pārvietot pa labi
+menuUnpin: Atspraust
+menuOpenNewTab: Atvērt jaunā cilnē
+menuOpenHere: Atvērt šajā cilnē
+menuCopyAddress: Kopēt adresi
+menuRemoveFromHistory: Noņemt no vēstures
+sectionActions: Darbības
+actionRun: Izpildīt
+actionClose: Aizvērt
+resultOtherWindow: Cits logs
+actionPin: Piespraust cilni
+actionUnpin: Atspraust cilni
+actionDuplicate: Dublēt cilni
+actionNewTab: Jauna cilne
+actionNewWindow: Jauns logs
+actionMoveToNewWindow: Pārvietot cilni uz jaunu logu
+actionMoveToOtherWindow: Pārvietot cilni uz citu logu
+actionMoveToWindow:
+  n: "Pārvietot cilni uz logu ar $1 (cilnes: $2)"
+actionCloseTab: Aizvērt cilni
+actionCloseOtherTabs: Aizvērt citas cilnes
+actionCloseDuplicateTabs: Aizvērt dublētās cilnes
+actionReload: Pārlādēt
+actionBookmark: Pievienot lapu grāmatzīmēm
+actionRemoveBookmark: Noņemt grāmatzīmi
+actionMute: Izslēgt cilnes skaņu
+actionUnmute: Ieslēgt cilnes skaņu
+actionReopenClosedTab: Atkārtoti atvērt aizvērto cilni
+actionOpenSettings: Aloft iestatījumi
+actionHistory: Vēsture
+actionDownloads: Lejupielādes
+actionBookmarks: Grāmatzīmes
+actionPasswords: Paroles
+actionExtensions: Paplašinājumi
+actionExtensionShortcuts: Paplašinājumu īsinājumtaustiņi
+actionBrowserSettings: Pārlūka iestatījumi
+actionClearBrowsingData: Notīrīt pārlūkošanas datus
+settingsTitle: Iestatījumi
+settingsShortcut: Īsinājumtaustiņš
+settingsSectionsLabel: Iestatījumu sadaļas
+settingsUpdated: Aloft ir atjaunināts uz versiju $1.
+settingsSeeWhatsNew: Skatīt jaunumus
+settingsPrivacy: Privātums
+settingsPrivacyLocal: Nekas neatstāj jūsu pārlūku
+settingsPrivacyLocalNote: Aloft neveic tīkla pieprasījumus, un tajā nav analītikas vai izsekošanas. Meklēšana tiek nosūtīta jūsu noklusējuma meklētājprogrammai vai atslēgvārda vietnei tikai tad, kad to izvēlaties.
+settingsPrivacyRead: Tiek lasīts šajā ierīcē, tikai kamēr Aloft ir atvērts
+settingsPrivacyReadNote: Jūsu atvērtās cilnes, vēsture, grāmatzīmes un nesen aizvērtās cilnes, lai parādītu rezultātus. Vietnes nevar lasīt Aloft vai neko, ko tas rāda.
+settingsPrivacySync: Iestatījumi tiek sinhronizēti ar jūsu pārlūku
+settingsPrivacySyncNote: Jūsu iestatījumi, tēmas un atslēgvārdi seko jūsu pārlūka profilam, ja esat ieslēguši sinhronizāciju. Tajos nav pārlūkošanas datu.
+settingsPrivacyPolicy: Privātuma politika
+settingsPermissions: Atļaujas un kāpēc tās Aloft ir vajadzīgas
+settingsFooterVersion: Aloft $1
+settingsFooterSource: Pirmkods GitHub
+settingsFooterMadeBy: Izveidoja
+settingsWhatsNew: Jaunumi
+settingsVersion: Jums ir versija $1.
+settingsEarlierVersions: Iepriekšējās versijas
+settingsWhatsNewInAloft: Paziņot par atjauninājumiem Aloft
+settingsWhatsNewInAloftNote: Pēc atjaunināšanas Aloft apakšā vienreiz parādās saite uz jaunumiem.
+settingsReleaseNew: Jauns
+settingsPreview: Priekšskatījums
+settingsPreviewScheme: Priekšskatīt režīmā
+settingsPreviewEditing: Tiek priekšskatīta tēma $1, vēl nav saglabāta
+settingsPreviewEditingUnnamed: Tiek priekšskatīta tēma, kas vēl nav saglabāta
+settingsPreviewNote: Jūsu īstās cilnes. No šejienes nekas netiek atvērts.
+settingsOpening: Aloft atvēršana
+settingsResults: Rezultāti
+settingsEnterOpensIn: Enter atver rezultātu
+settingsEnterNewTab: Jaunā cilnē
+settingsEnterCurrentTab: Pašreizējā cilnē
+settingsEnterNote: Shift+Enter to atver otrā.
+settingsSwitchToOpenTabs: Pārslēgties uz jau atvērtu lapu, nevis atvērt to vēlreiz
+settingsSources: Rādīt rezultātus no
+settingsLearnFromPicks: Mācīties no jūsu izvēlēm
+settingsLearnFromPicksNote: Lapa, ko vairākas reizes izvēlaties tam pašam tekstam, pārvietojas uz augšu, lai Enter to atvērtu. Tas, ko Aloft iemācās, paliek šajā ierīcē un pēc dažām nedēļām izzūd.
+settingsForgetPicks: Aizmirst, ko Aloft iemācījies
+settingsForgetPicksNote: Notīra visas lapas, ko Aloft iemācījies šajā ierīcē.
+settingsForgetPicksButton: Aizmirst
+settingsPicksForgotten: Aizmirsts.
+settingsBackup: Dublējums
+backupExport: Dublēt iestatījumus
+backupExportNote: Jūsu iestatījumi, tēmas un atslēgvārdi, saglabāti failā. Tajā nav nekā, ko Aloft iemācījies no jūsu izvēlēm, un nav pārlūkošanas datu.
+backupExportButton: Eksportēt
+backupImport: Atjaunot no dublējuma
+backupImportNote: Pirms kaut kas tiek saglabāts, jūs redzat, kas mainīsies. Dublējuma tēmas un atslēgvārdi tiek pievienoti jūsējiem.
+backupImportButton: Importēt
+backupAsk: Vai atjaunot šo dublējumu?
+backupReplacesSettings: Jūsu iestatījumi tiek aizstāti ar dublējuma iestatījumiem.
+backupThemesAdded:
+  n: "Pievienotās tēmas: $1."
+backupThemesSkipped:
+  n: "Izlaistās tēmas, kas neietilpst pārlūka sinhronizācijā: $1."
+backupBuiltIns: Iebūvētie atslēgvārdi tiek iestatīti kā dublējumā.
+backupKeywordsAdded:
+  n: "Pievienotie atslēgvārdi: $1."
+backupKeywordsSkipped:
+  n: "Izlaistie atslēgvārdi, kas neietilpst pārlūka sinhronizācijā: $1."
+backupKeywordsSwitchedOff:
+  n: "Atslēgvārdi, kas sakrīt ar citiem, tāpēc tiek izslēgti un saņem jaunu atslēgvārdu: $1."
+backupNewer: Šis dublējums ir no jaunākas Aloft versijas, tāpēc daļa no tā var netikt pārnesta.
+backupNothing: Šis dublējums atbilst tam, kas jums jau ir, tāpēc nav ko atjaunot.
+backupRestore: Atjaunot
+backupCancel: Atcelt
+backupClose: Aizvērt
+backupRestored: Atjaunots no dublējuma.
+backupTooLarge: Šis fails ir pārāk liels, lai būtu Aloft dublējums.
+backupNotBackup: Šis fails nav Aloft dublējums. Dublējumi ir JSON faili, kas eksportēti no Aloft iestatījumiem.
+backupFailed: Jūsu pārlūks šobrīd nesaglabāja visu dublējumu. Mēģiniet vēlreiz pēc minūtes.
+settingsShowPinned: Rādīt piespraustās cilnes virs rezultātiem
+settingsKeywords: Atslēgvārdi
+settingsKeywordsNote: Ierakstiet atslēgvārdu un pēc tam nospiediet atstarpi vai Tab, lai no Aloft meklētu vietnē vai jautātu MI. Ierakstiet Aloft logā @, lai redzētu visus atslēgvārdus; sākt ar @ var vienmēr. Tas, ko ierakstāt, kļūst par vietnes adreses daļu, tāpēc tiek saglabāts jūsu vēsturē.
+keywordEdit: Rediģēt $1
+keywordYours: Jūsu
+keywordName: Nosaukums
+keywordKeyword: Atslēgvārds
+keywordAddress: Adrese ar %s meklējamā teksta vietā
+keywordSave: Saglabāt
+keywordCancel: Atcelt
+keywordDelete: Dzēst
+keywordAdd: Pievienot atslēgvārdu
+keywordReset: Atiestatīt iebūvētos atslēgvārdus
+keywordResetConfirm: Vai atjaunot iebūvētos atslēgvārdus sākotnējā stāvoklī? Jūsu pašu atslēgvārdi paliek.
+keywordResetYes: Atiestatīt
+keywordErrorName: Piešķiriet nosaukumu.
+keywordErrorKeyword: Izmantojiet burtus, ciparus, punktus, defises vai pasvītras bez atstarpēm.
+keywordErrorTaken: Šis jau tiek izmantots citam atslēgvārdam.
+keywordErrorUrl: Izmantojiet http vai https adresi ar %s meklējamā teksta vietā.
+keywordErrorFull: Tas ir vairāk, nekā jūsu pārlūks var sinhronizēt. Vispirms noņemiet kādu atslēgvārdu vai saīsiniet adresi.
+settingsAppearance: Izskats
+settingsColorScheme: Krāsu režīms
+settingsSchemeSystem: Kā sistēmā
+settingsSchemeLight: Gaišs
+settingsSchemeDark: Tumšs
+settingsLightTheme: Gaišā tēma
+settingsDarkTheme: Tumšā tēma
+settingsPosition: Novietojums
+settingsPositionUpperThird: Augšējā trešdaļa
+settingsPositionCenter: Centrā
+settingsFont: Fonts
+settingsFontNote: Tikai fonti, kas jau ir šajā datorā; Aloft neko nelejupielādē.
+settingsFontSystem: Sistēmas
+settingsFontSans: Sans
+settingsFontSerif: Serif
+settingsFontRounded: Noapaļots
+settingsFontMono: Mono
+settingsFontCustom: Cits
+settingsFontName: Fonta nosaukums
+settingsFontNameInvalid: Fontu nosaukumos var būt tikai burti, cipari, atstarpes, punkti, defises un pasvītras.
+settingsDensity: Blīvums
+settingsDensityCompact: Kompakts
+settingsDensityDefault: Noklusējuma
+settingsDensityComfortable: Ērts
+themeNew: Jauna tēma
+themeEditShort: Rediģēt
+themeEditNamed: Rediģēt $1
+themeImport: Importēt tēmu
+themeImportTooLarge: Šis fails ir pārāk liels, lai būtu tēma (ne vairāk kā 8 KB).
+themeImportNotJson: Šis fails nav tēma. Tēmas ir JSON faili, kas eksportēti no Aloft.
+themeImportInvalid: Šajā tēmas failā kaut kā trūkst vai ir vērtība, ko Aloft nevar izmantot.
+themeCopyName: $1 kopija
+themeEditTitle: Rediģēt tēmu
+themeNewTitle: Jauna tēma
+themeBack: Atpakaļ
+themeForLight: Gaiša tēma
+themeForDark: Tumša tēma
+themeGroupSurfaces: Virsmas
+themeGroupText: Teksts
+themeGroupAccent: Akcents
+themeGroupCorners: Stūri
+themeColorPanelNote: Fons visam Aloft saturam
+themeColorSelectedNote: Iezīmētā rinda un elementi zem peles
+themeColorBorderNote: Malas un atdalītāji
+themeColorTextNote: Virsraksti un tas, ko rakstāt
+themeColorMutedNote: Adreses, padomi un etiķetes
+themeColorAccentNote: Žetoni, fokusa apmales un atlases marķieris
+themeContrastOk: $1:1
+themeContrastLow: $1:1, grūti salasāms
+themeContrastHint: Kontrasts uz fona, atlasītās rindas un iestatījumu lapas; mazam tekstam vajag 4,5:1, lai to būtu viegli lasīt.
+themeRadiusSquare: Asi
+themeRadiusSoft: Maigi
+themeRadiusRound: Apaļi
+themeRadiusRounder: Apaļāki
+themeName: Nosaukums
+themeColorPanel: Fons
+themeColorSelected: Atlasītā rinda
+themeColorBorder: Apmale
+themeColorText: Teksts
+themeColorMuted: Sekundārais teksts
+themeColorAccent: Akcents
+themeColorPick: "Izvēlēties krāsu: $1"
+themeRadius: Stūru rādiuss
+themeRadiusValue: $1 px
+themeSave: Saglabāt tēmu
+themeExport: Eksportēt
+themeDelete: Dzēst tēmu
+themeDeleteAsk: Vai dzēst šo tēmu? Tā tiks dzēsta no visām ierīcēm, ar kurām sinhronizējat.
+themeDiscardAsk: Vai iziet bez saglabāšanas? Jūsu izmaiņas šajā tēmā tiks zaudētas.
+themeDiscard: Atmest izmaiņas
+themeKeep: Turpināt rediģēt
+themeTooMany: Šai tēmai nav vietas. Aloft glabā līdz 16 tēmām, un tām jāietilpst tajā, ko sinhronizē jūsu pārlūks. Izdzēsiet kādu, ko neizmantojat.
+themeSaveFailed: Jūsu pārlūks šobrīd nesaglabāja tēmu. Mēģiniet vēlreiz pēc minūtes.
+themeSavedLight: Tēma $1 saglabāta kā jūsu gaišā tēma.
+themeSavedDark: Tēma $1 saglabāta kā jūsu tumšā tēma.
+themeAtLimit: Jums ir 16 tēmas, un vairāk Aloft neglabā. Izdzēsiet vienu, lai pievienotu vai importētu citu.
+themeImportInvalidField: Šajā tēmas failā ir vērtība, ko Aloft nevar izmantot ($1).
+settingsBlur: Aizmiglot lapu aiz Aloft
