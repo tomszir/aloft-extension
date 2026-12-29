@@ -4,6 +4,11 @@
      added on the release PR (scripts/release-notes.ts); rewrite it in plain
      words before merging. See docs/releasing.md. -->
 
+## 1.2.0 — 29 December 2026
+
+- Show Aloft in your browser's language, in 9 more languages.
+- Open Aloft with a key mapped in vimium c.
+
 ## 1.1.0 — 28 November 2026
 
 Aloft 1.1 does more with your tabs without leaving the keyboard, and can back up everything you've set up.
