@@ -20,13 +20,16 @@ The palette shows tab titles, history and bookmarks. Anything drawn into a web p
 
 ## How Aloft opens
 
-Aloft opens only from its keyboard shortcuts, which grant `activeTab` for the tab they're pressed on, so it needs no access to any site.
+Aloft opens from its keyboard shortcuts, which grant `activeTab` for the tab they're pressed on, so it needs no access to any site.
 
-| Trigger                                              | How                                                                     |
-| ---------------------------------------------------- | ----------------------------------------------------------------------- |
-| Alt+Q (`open-aloft` command)                         | the background injects the overlay into the active tab                  |
-| A second shortcut, e.g. Ctrl+T (`open-aloft-second`) | the same; it has no suggested key, so it's unset until the user sets it |
-| `chrome://` pages, the Web Store, the PDF viewer     | injection fails, so the palette opens as a tab of its own next to it    |
+| Trigger                                              | How                                                                                        |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Alt+Q (`open-aloft` command)                         | the background injects the overlay into the active tab                                     |
+| A second shortcut, e.g. Ctrl+T (`open-aloft-second`) | the same; it has no suggested key, so it's unset until the user sets it                    |
+| `chrome://` pages, the Web Store, the PDF viewer     | injection fails, so the palette opens as a tab of its own next to it                       |
+| Vimium C's `sendToExtension` command                 | the background opens the palette as a tab of its own, as the message grants no `activeTab` |
+
+**Only Vimium C may ask from outside** (`platform/other-extensions.ts`): `onMessageExternal` hears every installed extension, so the background checks the sender's id, which the browser vouches for, and takes one message, `open`. It returns no data. If a shortcut already granted `activeTab` on the page, the overlay opens there instead of a tab.
 
 **Why Ctrl+T is the user's to set:** browsers don't let an extension suggest Ctrl+T, but a person can assign it on the browser's shortcuts page (`chrome://extensions/shortcuts`), and it then takes the place of the browser's own new tab. Onboarding and settings walk through it and see it's set by reading `commands.getAll()`. It goes on a second command so Alt+Q keeps working. Aloft used to replace the new tab page instead and switch back to the previous tab, but the browser always showed the new tab for a moment first, so the page under the palette blinked. With Ctrl+T set this way, Aloft also offers `> New tab` for an empty tab.
 

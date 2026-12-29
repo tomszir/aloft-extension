@@ -61,6 +61,15 @@ Aloft opens with <kbd>Alt</kbd>+<kbd>Q</kbd> and needs no access to the sites yo
 
 To open it with <kbd>Ctrl</kbd>+<kbd>T</kbd> instead of a blank tab, give it that key yourself: browsers don't let an extension take it. Open your browser's extension shortcuts (`chrome://extensions/shortcuts`, or in Firefox, `about:addons`, then the gear menu and **Manage Extension Shortcuts**; the first-run page has a button), find **Open Aloft (second shortcut, like Ctrl+T)** and press <kbd>Ctrl</kbd>+<kbd>T</kbd> in its box. <kbd>Alt</kbd>+<kbd>Q</kbd> keeps working, and <kbd>&gt;</kbd> **New tab** in Aloft opens an empty tab.
 
+### From Vimium C
+
+[Vimium C](https://github.com/gdh1995/vimium-c) can open Aloft with a key of its own. Add this to its custom key mappings, with the key you want in place of `q`:
+
+- **Chrome, Helium and other Chromium browsers:** `map q sendToExtension id="neddelfbiddcgalggpghgbephhnebpjh" data="open"`
+- **Firefox:** `map q sendToExtension id="aloft@tomszir" data="open"`
+
+Aloft opens in a tab of its own this way, beside the page: browsers only let it open over a page from its own shortcut. <kbd>Esc</kbd> takes you back.
+
 ## Shortcuts
 
 | Keys                                                 | Does                                                                             |

@@ -24,10 +24,14 @@ export const test = base.extend<{
   darkSystem: boolean
   /** Set with test.use({ lang: 'de' }) for a browser whose interface is in another language. */
   lang: string | undefined
+  /** Set with test.use({ alsoLoad: dir }) to install another extension beside Aloft. */
+  alsoLoad: string | undefined
 }>({
   darkSystem: [false, { option: true }],
   lang: [undefined, { option: true }],
-  context: async ({ darkSystem, lang }, use, testInfo) => {
+  alsoLoad: [undefined, { option: true }],
+  context: async ({ darkSystem, lang, alsoLoad }, use, testInfo) => {
+    const extensions = [EXTENSION_DIR, ...(alsoLoad ? [alsoLoad] : [])].join(',')
     const profile = await mkdtemp(join(tmpdir(), 'aloft-e2e-'))
     const context = await chromium.launchPersistentContext(profile, {
       // Playwright's default headless build can't load extensions; its full
@@ -41,8 +45,8 @@ export const test = base.extend<{
       args: [
         ...(darkSystem ? ['--force-dark-mode'] : []),
         ...(lang ? [`--lang=${lang}`] : []),
-        `--disable-extensions-except=${EXTENSION_DIR}`,
-        `--load-extension=${EXTENSION_DIR}`,
+        `--disable-extensions-except=${extensions}`,
+        `--load-extension=${extensions}`,
       ],
     })
     // Real sites would make the tests flaky and leak nothing useful; serve a
