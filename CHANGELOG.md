@@ -6,8 +6,8 @@
 
 ## 1.2.0 — 29 December 2026
 
-- Show Aloft in your browser's language, in 9 more languages.
-- Open Aloft with a key mapped in vimium c.
+- Aloft now appears in your browser's language: Chinese (Simplified), French, German, Italian, Japanese, Korean, Latvian, Portuguese (Brazil) or Spanish, as well as English.
+- If you use Vimium C, you can give Aloft a key of its own there. Aloft opens in its own tab this way, and Esc takes you back. Aloft's page on GitHub has the line to add.
 
 ## 1.1.0 — 28 November 2026
 
