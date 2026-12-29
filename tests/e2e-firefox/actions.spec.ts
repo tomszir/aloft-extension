@@ -129,6 +129,9 @@ test('bookmarks the page, then removes the bookmark', async ({ firefox, control,
 
   await runAction(page, control, '> bookmark this', 'Bookmark this page')
   await expect.poll(() => bookmarkCount(control, page.url())).toBe(1)
+  // The bookmark is saved before Aloft closes, and opening it while it's still
+  // up closes it instead.
+  await expect.poll(() => page.$('aloft-overlay').then(Boolean)).toBe(false)
 
   await runAction(page, control, '> remove bookmark', 'Remove bookmark')
   await expect.poll(() => bookmarkCount(control, page.url())).toBe(0)
