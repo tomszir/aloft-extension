@@ -1,6 +1,7 @@
 import { browser } from 'wxt/browser'
 import { RELEASES } from '../core/releases'
 import { tellCtrlTUsers } from '../platform/ctrl-t-notice'
+import { serveOtherExtensions } from '../platform/other-extensions'
 import { openAloft } from '../platform/overlay'
 import { serveRelay } from '../platform/relay-host'
 import { currentVersion, noteUpdate } from '../platform/whats-new'
@@ -10,6 +11,7 @@ export default defineBackground(() => {
     if (command === 'open-aloft' || command === 'open-aloft-second') void openAloft(tab)
   })
 
+  serveOtherExtensions()
   if (import.meta.env.FIREFOX) serveRelay()
 
   // A first-run page shows the shortcut, and how to make Ctrl+T open Aloft:

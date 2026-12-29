@@ -13,7 +13,7 @@ const CACHE_DIR = resolve('node_modules/.cache/aloft-browsers')
 const EXTENSION_DIR = resolve('.output/firefox-mv3-e2e')
 
 const manifest: unknown = JSON.parse(readFileSync(resolve(EXTENSION_DIR, 'manifest.json'), 'utf8'))
-const ADDON_ID: string = Reflect.get(
+export const ADDON_ID: string = Reflect.get(
   Reflect.get(Reflect.get(Object(manifest), 'browser_specific_settings'), 'gecko'),
   'id',
 )
