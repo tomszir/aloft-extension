@@ -4,6 +4,11 @@
      added on the release PR (scripts/release-notes.ts); rewrite it in plain
      words before merging. See docs/releasing.md. -->
 
+## 1.2.0 — 29 December 2026
+
+- Aloft now appears in your browser's language: Chinese (Simplified), French, German, Italian, Japanese, Korean, Latvian, Portuguese (Brazil) or Spanish, as well as English.
+- If you use Vimium C, you can give Aloft a key of its own there. Aloft opens in its own tab this way, and Esc takes you back. Aloft's page on GitHub has the line to add.
+
 ## 1.1.0 — 28 November 2026
 
 Aloft 1.1 does more with your tabs without leaving the keyboard, and can back up everything you've set up.
